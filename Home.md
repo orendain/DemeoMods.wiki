@@ -1,1 +1,27 @@
+![Demeo Mods](https://github.com/orendain/DemeoMods/wiki/images/demeo-mods-title.png)
+
+## About Demeo Mods
+
 Demeo Mods is a collection of mods for the game [Demeo](https://www.resolutiongames.com/demeo) by [Resolution Games](https://www.resolutiongames.com/) released in May 2021.
+
+## Using Demeo Mods
+
+In order to use any of the released Demeo Mods you will need to download and install the MelonLoader application. This works with both the Oculus and Steam PC versions of Demeo. You can find installation instructions for the [MelonLoader application](https://wiki.demeomods.xyz/) and details for modding Demeo yourself on the [Demeo Modding Wiki](https://wiki.demeomods.xyz/).
+
+Currently there is not a native headset method for loading mods into Demeo.
+
+### Released Mods
+
+The current collection of released mods include:
+* [HouseRules](https://github.com/orendain/DemeoMods/releases/tag/v1.0.0-houserules)
+* [SkipIntro](https://github.com/orendain/DemeoMods/releases/tag/v1.4.0-roomfinder)
+* [RoomFinder](https://github.com/orendain/DemeoMods/releases/tag/v1.4.0-roomfinder)
+* [RoomCode](https://github.com/orendain/DemeoMods/releases/tag/v1.0.0-roomcode)
+
+## Shoutouts
+
+- Thanks to [PyrrhaDevs](https://github.com/PyrrhaDevs) for fostering the Demeo
+  modding community.
+- Thanks to [Pokachi](https://github.com/Pokachi) for heavy early exploration of
+  Demeo+Unity in the context of modding, and making those findings available to
+  the community.
