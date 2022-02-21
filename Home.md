@@ -18,6 +18,12 @@ The current collection of released mods include:
 * [RoomFinder](https://github.com/orendain/DemeoMods/releases/tag/v1.4.0-roomfinder)
 * [RoomCode](https://github.com/orendain/DemeoMods/releases/tag/v1.0.0-roomcode)
 
+## Installation
+
+All mods need to be located within the '\mods\' folder within the MelonLoader folder located within your respective Demeo install directory.
+
+Please follow any additional configuration required indicated by each mod's Readme file. 
+
 ## Shoutouts
 
 - Thanks to [PyrrhaDevs](https://github.com/PyrrhaDevs) for fostering the Demeo
