@@ -1,4 +1,4 @@
-![House Rules](https://github.com/orendain/DemeoMods/wiki/images/house-rules-logo-wide.png)
+![House Rules](https://github.com/orendain/DemeoMods/wiki/images/house-rules-logo-wide.png)\
 _Set your own challenges and be the Dungeon Master of your own game. Make your own rules and challenge your friends._
 
 ## About HouseRules 
