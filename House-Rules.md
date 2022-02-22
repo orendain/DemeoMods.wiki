@@ -54,5 +54,3 @@ Rules below work in both Private Multiplayer and Skirmish game modes:
 In order to create custom rules you must create a JSON configuration file and then stored within the game directory `<GAME_DIR>/UserData/HouseRules/<rulesetname>.json`.
 
 There is an example [LuckyDip Ruleset](../docs/LuckyDip.json) which uses many different rules for rapid gameplay that provided as a guide to help you get started. You can also use the [Setting Reference](https://github.com/orendain/DemeoMods/blob/v1.0.0-houserules/docs/SettingsReference.md) which contains lists of all different `BehaviourIDs`, `AbilityKeys` and other data types used by the Rules.
-
-## [View and download Latest Release](https://github.com/orendain/DemeoMods/releases)
