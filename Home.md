@@ -2,7 +2,7 @@
 
 ## About Demeo Mods
 
-Demeo Mods is a collection of mods for the game [Demeo](https://www.resolutiongames.com/demeo) by [Resolution Games](https://www.resolutiongames.com/) released in May 2021.
+Demeo Mods is a collection of mods for the game [Demeo](https://www.resolutiongames.com/demeo) by [Resolution Games](https://www.resolutiongames.com/) released in May 2021. You can find several contributors lurking within the [Demeo Modding Group Discord](https://discord.gg/ZuxbVMrZ) or when possible playing Demeo.
 
 ## Using Demeo Mods
 
