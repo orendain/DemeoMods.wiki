@@ -6,6 +6,9 @@ The name is inspired by the common habit of making up rules for games when playi
 
 The mod comes with a vetted set of play-tested rules and rulesets for players to use in creating custom Private or Skirmish games within Demeo. A player can also use the rules contained within HouseRules to create their own custom rulesets by creating a JSON configuration file of their very own.
 
+### Installation
+Please see the instructions for [installation required for all Demeo Mods](https://github.com/orendain/DemeoMods/wiki#installation).
+
 ## Rulesets
 The mod comes with pre-defined rulesets using the mods curated rules. A ruleset is merely a collection of rules used to alter the game in various ways to create new types of play or to enhance existing play. Below we will list and describe the included default Rulesets with the mod.
 
