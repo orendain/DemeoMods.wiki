@@ -6,7 +6,7 @@ The name is inspired by the common habit of making up rules for games when playi
 "rules") and the ability to group them to create custom gamemodes (or "rulesets"). 
 
 <details>
-  <summary>Developer Details :information_source:</summary>
+  <summary>Developer Details ℹ️ </summary>
 
 >See the [HouseRules_Core readme](https://github.com/orendain/DemeoMods/HouseRules_Core/README.md) for information about the HouseRules framework.
 </details>
@@ -27,13 +27,43 @@ The mod comes equipped with play-tested rules and rulesets for players to use in
 
 1. Install [MelonLoader](https://github.com/LavaGang/MelonLoader#how-to-use-the-installer)
    (must be version `0.5.3` or later).
-2. Download the the mods that you would like to use from the [releases page](https://github.com/orendain/DemeoMods/releases).
-3. Place the mod DLL files in the `/Mods` folder (created by MelonLoader) in your game directory.
+
+2. Download the HouseRules ZIP file mod or other mods that you would like to use from the [releases page](https://github.com/orendain/DemeoMods/releases).
+
+3. Place the mod DLL files in the `/Mods` folder (created by MelonLoader) in your game directory by either unzipping to the game folder or place them manually.
+
+<details>
+  <summary>View common game install directory locations ℹ️ </summary>
+
+Steam Default location:
+```
+C:\Program Files\Steam\steamapps\common\demeo\
+```
+Oculus Default location:
+```
+C:\Program Files\Oculus\Software\Software\resolution-games-demeo\
+```
+</details>
+
 4. You will need to launch the game at least once for the mods to write to the proper configuration files.
+
+<details>
+  <summary>How to verify Mod loaded after launch ℹ️ </summary>
+
+Locate the `melonloader.cfg` file within the `\MelonLoader\` directory within the Demeo install directory. It should contain the following text:
+```
+[HouseRules]
+defaultRuleset = ""
+loadRulesetsFromConfig = true
+```
+
+If the file does not exist or the text is not located there then the mods has not been properly installed.
+</details>
+
 5. Exit and re-launch you should see the HouseRules panel to the right of the main menu in the environment.
 
 <details>
-  <summary>Detailed MelonLoader Insturctions :information_source:</summary>
+  <summary>Detailed MelonLoader Insturctions ℹ️ </summary>
 
 >Please see detailed instructions for [MelonLoader installation](https://github.com/orendain/DemeoMods/wiki#installation) that is required for all Demeo Mods.
 </details>
@@ -41,7 +71,7 @@ The mod comes equipped with play-tested rules and rulesets for players to use in
 ## Rules and Rulesets
 
 <details>
-  <summary>Developer Details :information_source:</summary>
+  <summary>Developer Details ℹ️ :</summary>
 
 >See the [HouseRules_Essentials readme](https://github.com/orendain/DemeoMods/HouseRules_Essentials/README.md) for a list of all predefined rules and rulesets.
 </details>
