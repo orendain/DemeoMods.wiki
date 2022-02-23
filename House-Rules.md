@@ -2,8 +2,8 @@
 _Set your own challenges and be the Dungeon Master of your own game. Make your own rules and challenge your friends._
 
 ## About HouseRules 
-The name is inspired by the common habit of making up rules for games when playing at home or with friends that aren't in the actual game rules. So what does HouseRules do? Well it applies customizations to many settings, values, and toggles used within the existing Demeo code allowing a player to setup their own variation of the standard Demeo game. This framework allows the definition of modular gameplay modifications (or
-"rules") and the ability to group them to create custom gamemodes (or "rulesets"). 
+So what does HouseRules do? Well it applies customizations to many settings, values, and toggles used within the existing Demeo code allowing a player to setup their own variation of the standard Demeo game. The name is inspired by the common habit of making up rules for games when playing at home or with friends that aren't actually in the game your playing. The HouseRule framework allows the definition of modular gameplay modifications (or
+"rules") and the ability to group them to create custom game-modes (or "rulesets"). 
 
 <details>
   <summary>Developer Details ℹ️ </summary>
@@ -13,11 +13,12 @@ The name is inspired by the common habit of making up rules for games when playi
 
 
 ### How it works
-HouseRules creates multiplayer games which are playable by ALL Demeo players (both Quest and PC), but the mod itself currently runs only on PC. In order to play with a modified ruleset, the player hosting the game must be on a PC running this mod. Unmodded clients are able to join the modded game as normal and play with new game rules.
+HouseRules creates multiplayer games which are playable by ALL Demeo players regardless of platform or device. Currently the mod only runs on the PC VR clients from either the Oculus or Steam platform, we hope to add the non-VR PC Edition as it releases in the future. The ability to load mods into headset devices directly is not really implemented but may be explored in the future.
 
-The mod comes equipped with play-tested rules and rulesets for players to use in creating custom Private or Skirmish games within Demeo. A player can also use the rules contained within HouseRules to create their own custom rulesets by creating a JSON configuration file of their very own.
+This does not mean that non-PC VR players cannot enjoy the mod as only the player hosting the game must be running the mod as all guests that connect to the hosted game will receive the modded ruleset from the host!
 
-🚨🛑 __IMPORTANT__ - During gameplay client machines will update their board state internally - They are sent frequent updates from the host to resynchronise board states. Some rules may cause temporary inconsistencies with clients seeing a different board view to the host. These inconsistencies are generally short lived and do not adversely affect gameplay.🛑🚨
+🚨🛑 __IMPORTANT__ - During gameplay client machines will update their board state internally - They are sent frequent updates from the host to resynchronize the board states. Some rules may cause temporary inconsistencies with clients seeing a different board view to the host. These inconsistencies are generally short lived and do not adversely affect gameplay.🛑🚨
+
 
 ### Installation
 
@@ -68,10 +69,12 @@ If the file does not exist or the text is not located there then the mods has no
 >Please see detailed instructions for [MelonLoader installation](https://github.com/orendain/DemeoMods/wiki#installation) that is required for all Demeo Mods.
 </details>
 
+
 ## Rules and Rulesets
+The mod comes equipped with play-tested rules and rulesets for players to use in creating custom Private or Skirmish games within Demeo. A player can also use the rules contained within HouseRules to create their own custom rulesets by creating a JSON configuration file of their very own.
 
 <details>
-  <summary>Developer Details ℹ️ :</summary>
+  <summary>Developer Details ℹ️ </summary>
 
 >See the [HouseRules_Essentials readme](https://github.com/orendain/DemeoMods/HouseRules_Essentials/README.md) for a list of all predefined rules and rulesets.
 </details>
