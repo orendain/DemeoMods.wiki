@@ -31,7 +31,7 @@ This does not mean that non-PC VR players cannot enjoy the mod as only the playe
 
 2. Download the HouseRules ZIP file mod or other mods that you would like to use from the [releases page](https://github.com/orendain/DemeoMods/releases).
 
-3. Place the mod DLL files in the `/Mods` folder (created by MelonLoader) in your game directory by either unzipping to the game folder or place them manually.
+3. Place the mod DLL files in the `\Mods\` folder (created by MelonLoader) in your game directory by either unzipping to the game folder or place them manually. Note: the *.JSON file goes into the `\UserData\` folder in the same directory if you choose a manual process.
 
 <details>
   <summary>View common game install directory locations ℹ️ </summary>
