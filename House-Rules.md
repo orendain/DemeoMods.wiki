@@ -45,14 +45,15 @@ _Note the MelonLauncher will run each time you start the game._
 <details>
   <summary>View common game install directory locations ℹ️ </summary>
 
-Steam Default location:
-```
-C:\Program Files\Steam\steamapps\common\demeo\
-```
-Oculus Default location:
-```
-C:\Program Files\Oculus\Software\Software\resolution-games-demeo\
-```
+>Steam Default location:
+>```
+>C:\Program Files\Steam\steamapps\common\demeo\
+>```
+
+>Oculus Default location:
+>```
+>C:\Program Files\Oculus\Software\Software\resolution-games-demeo\
+>```
 </details>
 
 5. Run Demeo, this will create the default configuration for the mod to run. You then need to close the game.
@@ -62,14 +63,14 @@ C:\Program Files\Oculus\Software\Software\resolution-games-demeo\
 <details>
   <summary>How to verify Mod loaded after launch ℹ️ </summary>
 
-Locate the `melonloader.cfg` file within the `\MelonLoader\` directory within the Demeo install directory. It should contain the following text:
-```
-[HouseRules]
-defaultRuleset = ""
-loadRulesetsFromConfig = true
-```
-
-If the file does not exist or the text is not located there then the mods has not been properly installed.
+>Locate the `melonloader.cfg` file within the `\MelonLoader\` directory within the Demeo install directory. It should contain the following text:
+>```
+>[HouseRules]
+>defaultRuleset = ""
+>loadRulesetsFromConfig = true
+>```
+>
+>If the file does not exist or the text is not located there then the mods has not been properly installed.
 </details>
 
 
