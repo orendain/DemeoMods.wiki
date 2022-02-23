@@ -2,26 +2,45 @@
 _Set your own challenges and be the Dungeon Master of your own game. Make your own rules and challenge your friends._
 
 ## About HouseRules 
-The name is inspired by the common habit of making up rules for games when playing at home or with friends that aren't in the actual game rules. So what does HouseRules do? Well it applies customizations to many settings, values, and toggles used within the existing Demeo code allowing a player to setup their own variation of the standard Demeo game.
+The name is inspired by the common habit of making up rules for games when playing at home or with friends that aren't in the actual game rules. So what does HouseRules do? Well it applies customizations to many settings, values, and toggles used within the existing Demeo code allowing a player to setup their own variation of the standard Demeo game. This framework allows the definition of modular gameplay modifications (or
+"rules") and the ability to group them to create custom gamemodes (or "rulesets"). 
 
-The mod comes with a vetted set of play-tested rules and rulesets for players to use in creating custom Private or Skirmish games within Demeo. A player can also use the rules contained within HouseRules to create their own custom rulesets by creating a JSON configuration file of their very own.
+<details>
+  <summary>Developer Details :information_source:</summary>
+
+See the [HouseRules_Core readme](https://github.com/orendain/DemeoMods/HouseRules_Core/README.md) for information about the HouseRules framework.
+
+</details>
+
+
+### How it works
+HouseRules creates multiplayer games which are playable by ALL Demeo players (both Quest and PC), but the mod itself currently runs only on PC. In order to play with a modified ruleset, the player hosting the game must be on a PC running this mod. Unmodded clients are able to join the modded game as normal and play with new game rules.
+
+The mod comes equipped with play-tested rules and rulesets for players to use in creating custom Private or Skirmish games within Demeo. A player can also use the rules contained within HouseRules to create their own custom rulesets by creating a JSON configuration file of their very own.
+
+🚨🛑 __IMPORTANT__ - During gameplay client machines will update their board state internally - They are sent frequent updates from the host to resynchronise board states. Some rules may cause temporary inconsistencies with clients seeing a different board view to the host. These inconsistencies are generally short lived and do not adversely affect gameplay.🛑🚨
 
 ### Installation
 Please see the instructions for [installation required for all Demeo Mods](https://github.com/orendain/DemeoMods/wiki#installation). The mods currently only work on a PC VR version of the client and not on the native headset device, however only the Host has to have the mods installed and create the games. Once the Host creates a modified game all players regardless of platform or device can participate in the modified game.
 
-## Rulesets
-The mod comes with pre-defined rulesets using the mods curated rules. A ruleset is merely a collection of rules used to alter the game in various ways to create new types of play or to enhance existing play. Below we will list and describe the included default Rulesets with the mod.
+> Note: Only PCVR versions of games are currently supported.
+> E.g., playing on a Quest2 works, but only when linked to a PC.
 
-- __The Swirl__ : Only poison, fireballs and vortexes. Health and POIs aplenty, but must defeat all enemies to escape.
-- __Beat The Clock__ : Ultra health. Ultra card recycling. Only 15 rounds to escape...
-- __Hunter's Paradise__ : Pets, pets, pets! And hunter's mark.
-- __Difficulty Easy__ : Decreased game difficulty for a more casual playstyle.
-- __Difficulty Hard__ : Increased game difficulty for a greater challenge.
-- __Difficulty Legendary__ : Increased game difficulty for those who want to be a legend.
-- __No Surprises__ :  No surprises in the dark or coming through doors.
-- __Quick and the Dead__ : A mode with a small hand but fast turnaround time on cards means you need to not hesitate.
+1. Install [MelonLoader](https://github.com/LavaGang/MelonLoader#how-to-use-the-installer)
+   (must be version `0.5.3` or later).
+2. Download the the mods that you would like to use from the [releases page](https://github.com/orendain/DemeoMods/releases).
+3. Place the mod DLL files in the `/Mods` folder (created by MelonLoader) in your game directory.
+4. Done. The mods will load automatically upon starting the game.
 
-## Rules 
+## Rules and Rulesets
+
+<details>
+  <summary>Developer Details :information_source:</summary>
+
+See the [HouseRules_Essentials readme](https://github.com/orendain/DemeoMods/HouseRules_Essentials/README.md) for a list of all predefined rules and rulesets.
+</details>
+
+### Rules 
 As rules are created we will update the list below. These are all the play tested rules contained within the mod present for the players use. If you would like to learn about the JSON configuration and in-depth details of each rule [visit the ReadMe file for HouseRules Essentials](https://github.com/orendain/DemeoMods/blob/v1.0.0-houserules/HouseRules_Essentials/README.md) to do so.
 
 Rules below work in both Private Multiplayer and Skirmish game modes:
@@ -53,7 +72,23 @@ Rules below work in both Private Multiplayer and Skirmish game modes:
 - __AbilityRandomPieceListRule__: The randomPieceList for Abilities is adjusted
 - __RatNestsSpawnGoldRule__: Rat nests spawn 💰gold💰 
 
+### Rulesets
+The mod comes with pre-defined rulesets using the mods curated rules. A ruleset is merely a collection of rules used to alter the game in various ways to create new types of play or to enhance existing play. Below we will list and describe the included default Rulesets with the mod.
+
+- __The Swirl__ : Only poison, fireballs and vortexes. Health and POIs aplenty, but must defeat all enemies to escape.
+- __Beat The Clock__ : Ultra health. Ultra card recycling. Only 15 rounds to escape...
+- __Hunter's Paradise__ : Pets, pets, pets! And hunter's mark.
+- __Difficulty Easy__ : Decreased game difficulty for a more casual playstyle.
+- __Difficulty Hard__ : Increased game difficulty for a greater challenge.
+- __Difficulty Legendary__ : Increased game difficulty for those who want to be a legend.
+- __No Surprises__ :  No surprises in the dark or coming through doors.
+- __Quick and the Dead__ : A mode with a small hand but fast turnaround time on cards means you need to not hesitate.
+
+
 ## Creating custom Rulesets
-In order to create custom rules you must create a JSON configuration file and then stored within the game directory `<GAME_DIR>/UserData/HouseRules/<rulesetname>.json`.
+In order to create custom rules you must create a JSON configuration file and then stored within the game directory `<GAME_DIR>/UserData/HouseRules/<rulesetname>.json`. It is currently necessary to select the ruleset to be load by editing the `MelonloaderPreferences.cfg` file before starting the game.
 
 There is an example [LuckyDip Ruleset](../docs/LuckyDip.json) which uses many different rules for rapid gameplay that provided as a guide to help you get started. You can also use the [Setting Reference](https://github.com/orendain/DemeoMods/blob/v1.0.0-houserules/docs/SettingsReference.md) which contains lists of all different `BehaviourIDs`, `AbilityKeys` and other data types used by the Rules.
+
+## Get in Touch
+We have a dedicated [HouseRules Discord Channel ![Discord](https://img.shields.io/discord/841011788195823626.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/N9DZB5ebmj) to chat about gameplay, new rule ideas, report bugs or maybe get involved with writing some new rules. Come over and say 👋 'Hi' 👋
