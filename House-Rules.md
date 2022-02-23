@@ -97,3 +97,20 @@ There is an example [LuckyDip Ruleset](../docs/LuckyDip.json) which uses many di
 
 ## Get in Touch
 We have a dedicated [HouseRules Discord Channel ![Discord](https://img.shields.io/discord/841011788195823626.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/N9DZB5ebmj) to chat about gameplay, new rule ideas, report bugs or maybe get involved with writing some new rules. Come over and say 👋 'Hi' 👋
+
+
+<details>
+  <summary><i>Show Example JSON config for AbilityAoeAdjustedRule</i></summary>
+
+  ```json
+  {
+    "Rule": "AbilityAoeAdjustedRule",
+    "Config": {
+      "StrengthenCourage": 1,
+      "Strength": 1,
+      "Speed": 1,
+      "Heal": 1,
+    }
+  },
+  ```
+</details>
