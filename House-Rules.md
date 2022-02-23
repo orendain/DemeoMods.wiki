@@ -8,8 +8,7 @@ The name is inspired by the common habit of making up rules for games when playi
 <details>
   <summary>Developer Details :information_source:</summary>
 
-See the [HouseRules_Core readme](https://github.com/orendain/DemeoMods/HouseRules_Core/README.md) for information about the HouseRules framework.
-
+>See the [HouseRules_Core readme](https://github.com/orendain/DemeoMods/HouseRules_Core/README.md) for information about the HouseRules framework.
 </details>
 
 
@@ -21,10 +20,10 @@ The mod comes equipped with play-tested rules and rulesets for players to use in
 🚨🛑 __IMPORTANT__ - During gameplay client machines will update their board state internally - They are sent frequent updates from the host to resynchronise board states. Some rules may cause temporary inconsistencies with clients seeing a different board view to the host. These inconsistencies are generally short lived and do not adversely affect gameplay.🛑🚨
 
 ### Installation
-Please see the instructions for [installation required for all Demeo Mods](https://github.com/orendain/DemeoMods/wiki#installation). The mods currently only work on a PC VR version of the client and not on the native headset device, however only the Host has to have the mods installed and create the games. Once the Host creates a modified game all players regardless of platform or device can participate in the modified game.
 
 > Note: Only PCVR versions of games are currently supported.
 > E.g., playing on a Quest2 works, but only when linked to a PC.
+> However only the player hosting the game has to have the mod installed, all other guests can simply join to participate in a modded game.
 
 1. Install [MelonLoader](https://github.com/LavaGang/MelonLoader#how-to-use-the-installer)
    (must be version `0.5.3` or later).
@@ -32,12 +31,18 @@ Please see the instructions for [installation required for all Demeo Mods](https
 3. Place the mod DLL files in the `/Mods` folder (created by MelonLoader) in your game directory.
 4. Done. The mods will load automatically upon starting the game.
 
+<details>
+  <summary>Detailed MelonLoader Insturctions :information_source:</summary>
+
+>Please see detailed instructions for [MelonLoader installation](https://github.com/orendain/DemeoMods/wiki#installation) that is required for all Demeo Mods.
+</details>
+
 ## Rules and Rulesets
 
 <details>
   <summary>Developer Details :information_source:</summary>
 
-See the [HouseRules_Essentials readme](https://github.com/orendain/DemeoMods/HouseRules_Essentials/README.md) for a list of all predefined rules and rulesets.
+>See the [HouseRules_Essentials readme](https://github.com/orendain/DemeoMods/HouseRules_Essentials/README.md) for a list of all predefined rules and rulesets.
 </details>
 
 ### Rules 
