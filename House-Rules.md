@@ -24,14 +24,23 @@ This does not mean that non-PC VR players cannot enjoy the mod as only the playe
 
 > Note: Only PCVR versions of games are currently supported.
 > E.g., playing on a Quest2 works, but only when linked to a PC.
-> However only the player hosting the game has to have the mod installed, all other guests can simply join to participate in a modded game.
+> However only the player hosting the game has to have the mod installed, all other guests can simply join to participate in a modified game.
 
 1. Install [MelonLoader](https://github.com/LavaGang/MelonLoader#how-to-use-the-installer)
    (must be version `0.5.3` or later).
 
-2. Download the HouseRules ZIP file mod or other mods that you would like to use from the [releases page](https://github.com/orendain/DemeoMods/releases).
+<details>
+  <summary>Detailed MelonLoader Insturctions ℹ️ </summary>
 
-3. Place the mod DLL files in the `\Mods\` folder (created by MelonLoader) in your game directory by either unzipping to the game folder or place them manually. Note: the *.JSON file goes into the `\UserData\` folder in the same directory if you choose a manual process.
+>Please see detailed instructions for [MelonLoader installation](https://github.com/orendain/DemeoMods/wiki#installation) that is required for all Demeo Mods.
+</details>
+
+2. Run Demeo, you will see the MelonLoader launcher run and then the game will begin loading. You may close the game once it has finished loading. 
+_Note the MelonLauncher will run each time you start the game._
+
+3. Download the HouseRules ZIP file mod or other mods that you would like to use from the [releases page](https://github.com/orendain/DemeoMods/releases).
+
+4. Place the HouseRules DLL files in the `\Mods\` folder, created by MelonLoader, in your game directory by either unzipping to the game directory or placing them manually. _Note the *.JSON file goes into the `\UserData\` folder in the same directory if you choose a manual process._
 
 <details>
   <summary>View common game install directory locations ℹ️ </summary>
@@ -46,7 +55,9 @@ C:\Program Files\Oculus\Software\Software\resolution-games-demeo\
 ```
 </details>
 
-4. You will need to launch the game at least once for the mods to write to the proper configuration files.
+5. Run Demeo, this will create the default configuration for the mod to run. You then need to close the game.
+
+6. Re-launch Demeo and you should see the HouseRules panel to the right of the main menu in the environment.
 
 <details>
   <summary>How to verify Mod loaded after launch ℹ️ </summary>
@@ -61,13 +72,6 @@ loadRulesetsFromConfig = true
 If the file does not exist or the text is not located there then the mods has not been properly installed.
 </details>
 
-5. Exit and re-launch you should see the HouseRules panel to the right of the main menu in the environment.
-
-<details>
-  <summary>Detailed MelonLoader Insturctions ℹ️ </summary>
-
->Please see detailed instructions for [MelonLoader installation](https://github.com/orendain/DemeoMods/wiki#installation) that is required for all Demeo Mods.
-</details>
 
 
 ## Rules and Rulesets
@@ -78,6 +82,7 @@ The mod comes equipped with play-tested rules and rulesets for players to use in
 
 >See the [HouseRules_Essentials readme](https://github.com/orendain/DemeoMods/HouseRules_Essentials/README.md) for a list of all predefined rules and rulesets.
 </details>
+
 
 ### Rules 
 As rules are created we will update the list below. These are all the play tested rules contained within the mod present for the players use. If you would like to learn about the JSON configuration and in-depth details of each rule [visit the ReadMe file for HouseRules Essentials](https://github.com/orendain/DemeoMods/blob/v1.0.0-houserules/HouseRules_Essentials/README.md) to do so.
