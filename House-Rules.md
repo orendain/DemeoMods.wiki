@@ -114,14 +114,73 @@ Rules below work in both Private Multiplayer and Skirmish game modes:
 ### Rulesets
 The mod comes with pre-defined rulesets using the mods curated rules. A ruleset is merely a collection of rules used to alter the game in various ways to create new types of play or to enhance existing play. Below we will list and describe the included default Rulesets with the mod.
 
-- __The Swirl__ : Only poison, fireballs and vortexes. Health and POIs aplenty, but must defeat all enemies to escape.
-- __Beat The Clock__ : Ultra health. Ultra card recycling. Only 15 rounds to escape...
-- __Hunter's Paradise__ : Pets, pets, pets! And hunter's mark.
-- __Difficulty Easy__ : Decreased game difficulty for a more casual playstyle.
-- __Difficulty Hard__ : Increased game difficulty for a greater challenge.
-- __Difficulty Legendary__ : Increased game difficulty for those who want to be a legend.
-- __No Surprises__ :  No surprises in the dark or coming through doors.
-- __Quick and the Dead__ : A mode with a small hand but fast turnaround time on cards means you need to not hesitate.
+#### The Swirl
+_"Only poison, fireballs and vortexes. Health and POIs aplenty, but must defeat all enemies to escape."_
+- Increased player health to 50
+- Increased Card recycle value
+- Cannot exit the map until all monsters are dead
+- Monster Spawns disabled
+- Card Hand is only [Poison Bomb](https://demeo.fandom.com/wiki/Poison_Bomb), [Fireball](https://demeo.fandom.com/wiki/Fireball), and [Vortex](https://demeo.fandom.com/wiki/Vortex)
+
+
+#### Beat The Clock 
+_"Ultra health. Ultra card recycling. Only 15 rounds to escape..."_
+- Increased player health to 200
+- Increased Card recycle value
+- Each map has increased Points of Interest
+- Round Limit: 15, complete the adventure before the last turn or you all die (Host will see Round timer)
+
+
+#### Hunter's Paradise 
+_"Pets, pets, pets! And hunter's mark."_
+- Starting hand is altered and the following cards are made to replenish: [Call Companion](https://demeo.fandom.com/wiki/Call_Companion), [Mark Target](https://demeo.fandom.com/wiki/Mark_Target), and [Summon Elemental](https://demeo.fandom.com/wiki/Summon_Elemental)
+- [Mark Target](https://demeo.fandom.com/wiki/Mark_Target) is reduced to 2 turns
+- Allowed cards are altered in addition to replenish cards you can get: [Bone](https://demeo.fandom.com/wiki/Bone), [Charm](https://demeo.fandom.com/wiki/Charm), [Strength Potion](https://demeo.fandom.com/wiki/Strength_Potion), and [Swiftness Potion](https://demeo.fandom.com/wiki/Swiftness_Potion)
+- [Mark Target](https://demeo.fandom.com/wiki/Mark_Target) now causes all summons to target the effected creature
+- Healing Fountains and Treasure chests increased on each map
+
+#### Difficulty Easy 
+_"Decreased game difficulty for a more casual playstyle."_
+- No monster respawns
+- Monsters cannot open doors
+- Monster damage reduced 40%
+- Monster health reduced 20%
+
+
+#### Difficulty Hard 
+_"Increased game difficulty for a greater challenge."_
+- Monster damage increased 20%
+- Monster health increased 20%
+- Card recycle value decreased 20%
+- Card mana generation decreased 20%
+
+
+#### Difficulty Legendary 
+_"Increased game difficulty for those who want to be a legend."_
+- Monster damage increased 40%
+- Monster health increased 40%
+- Card recycle value decreased 40%
+- Card mana generation decreased 40%
+
+
+#### No Surprises 
+_"No surprises in the dark or coming through doors."_
+- No monster respawns
+- Monsters cannot open doors
+
+#### Quick and the Dead 
+_"A mode with a small hand but fast turnaround time on cards means you need to not hesitate."_
+- Card recycle value increased 50%
+- Card mana generation increased 50%
+- Hand size reduced to 7 cards
+
+
+#### Hoarders
+_"A large hand size but you may not get them fast enough."_
+- Card recycle value increased 50%
+- Card mana generation value decreased 10%
+- Hand size increased to 22 cards
+
 
 
 ## Creating custom Rulesets
