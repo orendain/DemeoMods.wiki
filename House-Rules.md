@@ -35,7 +35,7 @@ This does not mean that non-PC VR players cannot enjoy the mod as only the playe
 >Please see detailed instructions for [MelonLoader installation](https://github.com/orendain/DemeoMods/wiki#installation) that is required for all Demeo Mods.
 </details>
 
-2. Run Demeo, you will see the MelonLoader launcher run and then the game will begin loading. You may close the game once it has finished loading.\ 
+2. Run Demeo, you will see the MelonLoader launcher run and then the game will begin loading. You may close the game once it has finished loading.\
 _Note the MelonLauncher will run each time you start the game._
 
 3. Download the HouseRules ZIP file mod or other mods that you would like to use from the [releases page](https://github.com/orendain/DemeoMods/releases).
