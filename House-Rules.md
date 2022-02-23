@@ -29,7 +29,8 @@ The mod comes equipped with play-tested rules and rulesets for players to use in
    (must be version `0.5.3` or later).
 2. Download the the mods that you would like to use from the [releases page](https://github.com/orendain/DemeoMods/releases).
 3. Place the mod DLL files in the `/Mods` folder (created by MelonLoader) in your game directory.
-4. Done. The mods will load automatically upon starting the game.
+4. You will need to launch the game at least once for the mods to write to the proper configuration files.
+5. Exit and re-launch you should see the HouseRules panel to the right of the main menu in the environment.
 
 <details>
   <summary>Detailed MelonLoader Insturctions :information_source:</summary>
