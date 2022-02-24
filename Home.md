@@ -14,7 +14,7 @@ Currently there is not a native headset method for loading mods into Demeo.
 
 The current collection of released mods include:
 * [HouseRules](https://github.com/orendain/DemeoMods/releases/tag/v1.0.0-houserules)
-* [SkipIntro](https://github.com/orendain/DemeoMods/releases/tag/v1.4.0-roomfinder)
+* [SkipIntro](https://github.com/orendain/DemeoMods/releases/tag/v1.3.0-skipintro)
 * [RoomFinder](https://github.com/orendain/DemeoMods/releases/tag/v1.4.0-roomfinder)
 * [RoomCode](https://github.com/orendain/DemeoMods/releases/tag/v1.0.0-roomcode)
 
