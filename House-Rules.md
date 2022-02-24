@@ -64,7 +64,7 @@ _Note the *.JSON file goes into the `\UserLibs\` folder in the same directory if
 <details>
   <summary>How to verify Mod loaded after launch ℹ️ </summary>
 
->Locate the `melonloader.cfg` file within the `\UserLibs\` directory within the Demeo install directory. It should contain the following text:
+>Locate the `melonloader.cfg` file within the `\UserData\` directory within the Demeo install directory. It should contain the following text:
 >```
 >[HouseRules]
 >defaultRuleset = ""
