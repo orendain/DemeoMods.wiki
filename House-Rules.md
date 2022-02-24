@@ -41,7 +41,7 @@ _Note the MelonLauncher will run each time you start the game._
 3. Download the HouseRules ZIP file mod or other mods that you would like to use from the [releases page](https://github.com/orendain/DemeoMods/releases).
 
 4. Place the HouseRules DLL files in the `\Mods\` folder, created by MelonLoader, in your game directory by either unzipping to the game directory or placing them manually.\
-_Note the *.JSON file goes into the `\UserData\` folder in the same directory if you choose a manual process._
+_Note the *.JSON file goes into the `\UserLibs\` folder in the same directory if you choose a manual process._
 
 <details>
   <summary>View common game install directory locations ℹ️ </summary>
@@ -64,7 +64,7 @@ _Note the *.JSON file goes into the `\UserData\` folder in the same directory if
 <details>
   <summary>How to verify Mod loaded after launch ℹ️ </summary>
 
->Locate the `melonloader.cfg` file within the `\MelonLoader\` directory within the Demeo install directory. It should contain the following text:
+>Locate the `melonloader.cfg` file within the `\UserData\` directory within the Demeo install directory. It should contain the following text:
 >```
 >[HouseRules]
 >defaultRuleset = ""
