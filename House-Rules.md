@@ -81,7 +81,7 @@ _Note the MelonLauncher will now run each time you start the game._
 >HouseRules_Configuration.dll
 >```
 >
-> While the file `Newtonsoft.JSON.dll` goes into the `\UserLibs` folder.\
+> While the file `Newtonsoft.JSON.dll` goes into the `\UserLibs` folder.
 >
 > 🚨 If you do not see a `\Mods` or `\UserLibs` folder(s) you will need to make sure [MelonLoader](https://wiki.demeomods.xyz/) is installed properly.
 </details>
