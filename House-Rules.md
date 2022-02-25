@@ -2,7 +2,7 @@
 _Set your own challenges and be the Dungeon Master of your own game. Make your own rules and challenge your friends._
 
 ## About HouseRules 
-So what does HouseRules do? Well it applies customizations to many settings, values, and toggles used within the existing Demeo code allowing a player to setup their own variation of the standard Demeo game. The name is inspired by the common habit of making up rules for games when playing at home or with friends that aren't actually in the game your playing. The HouseRule framework allows the definition of modular gameplay modifications (or
+So what does HouseRules do? Well it applies customizations to many settings, values, and toggles used within the existing Demeo code allowing a player to setup their own variation of a standard Demeo game. The name is inspired by the common habit of making up rules for games when playing at home or with friends that aren't actually in the game your playing. The HouseRule framework allows the definition of modular gameplay modifications (or
 "rules") and the ability to group them to create custom game-modes (or "rulesets"). 
 
 <details>
@@ -11,20 +11,19 @@ So what does HouseRules do? Well it applies customizations to many settings, val
 >See the [HouseRules_Core readme](https://github.com/orendain/DemeoMods/HouseRules_Core/README.md) for information about the HouseRules framework.
 </details>
 
-
 ### How it works
-HouseRules creates multiplayer games which are playable by ALL Demeo players regardless of platform or device. Currently the mod only runs on the PC VR clients from either the Oculus or Steam platform, we hope to add the non-VR PC Edition as it releases in the future. The ability to load mods into headset devices directly is not really implemented but may be explored in the future.
+Once the mod is installed you will be shown a list of HouseRules within the game environment. You will select the ruleset you wish to use and then create a Private or Skirmish mode game. The Private multiplayer games are playable by __*ALL*__ Demeo players regardless of the platform or device. 
 
-This does not mean that non-PC VR players cannot enjoy the mod as only the player hosting the game must be running the mod as all guests that connect to the hosted game will receive the modded ruleset from the host!
+This is possible because while the mod does require a PC VR client on either the Oculus or Steam platform for installation __ONLY__ the player hosting the game has to be running the mod. All other players simply connect to the game and will receive the selected ruleset from the host. So any other client or device supported via cross play can join a HouseRule modified game!
 
-🚨🛑 __IMPORTANT__ - During gameplay client machines will update their board state internally - They are sent frequent updates from the host to resynchronize the board states. Some rules may cause temporary inconsistencies with clients seeing a different board view to the host. These inconsistencies are generally short lived and do not adversely affect gameplay.🛑🚨
-
+We hope to add mod loading within local devices (i.e. Quest headset) possibly in the future. The non-VR client, Demeo PC Edition, should be fully supported once it comes inline with the current VR client to become cross play compatible.
 
 ### Installation
 
-> Note: Only PCVR versions of games are currently supported.
-> E.g., playing on a Quest2 works, but only when linked to a PC.
-> However only the player hosting the game has to have the mod installed, all other guests can simply join to participate in a modified game.
+> Note: Only PC VR client versions either Oculus or Steam of Demeo are currently supported.\
+> E.g., playing on a Quest2 works but only when linked to a PC.
+>
+> __Only the player hosting the game has to have the mod installed, all other players can simply join to participate in a modified game regardless of client or device.__
 
 1. Install [MelonLoader](https://github.com/LavaGang/MelonLoader#how-to-use-the-installer)
    (must be version `0.5.3` or later).
@@ -36,12 +35,25 @@ This does not mean that non-PC VR players cannot enjoy the mod as only the playe
 </details>
 
 2. Run Demeo, you will see the MelonLoader launcher run and then the game will begin loading. You may close the game once it has finished loading.\
-_Note the MelonLauncher will run each time you start the game._
+_Note the MelonLauncher will now run each time you start the game._
 
-3. Download the HouseRules ZIP file mod or other mods that you would like to use from the [releases page](https://github.com/orendain/DemeoMods/releases).
+<details>
+  <summary>How to verify the MelonLoader is installed ℹ️ </summary>
 
-4. Place the HouseRules DLL files in the `\Mods\` folder, created by MelonLoader, in your game directory by either unzipping to the game directory or placing them manually.\
-_Note the `Newtonsoft.JSON.dll` file goes into the `\UserLibs\` folder in the same directory if you choose a manual process._
+>You will see the following directories listed within your Demeo game install directory:
+>```
+>\MelonLoader
+>\Mods
+>\UserData
+>\UserLibs
+>```
+>
+> 🚨 If any of these directories are missing then MelonLoader will not work properly.
+</details>
+
+3. Download the HouseRules ZIP file or other mod(s) that you would like to use from the [releases page](https://github.com/orendain/DemeoMods/releases).
+
+4. Unzip the HouseRules ZIP file to your Demeo game install directory, otherwise refer to the manual installation notes below.
 
 <details>
   <summary>View common game install directory locations ℹ️ </summary>
@@ -57,12 +69,29 @@ _Note the `Newtonsoft.JSON.dll` file goes into the `\UserLibs\` folder in the sa
 >```
 </details>
 
-5. Run Demeo, this will create the default configuration for the mod to run. You then need to close the game.
+<details>
+  <summary>Manual install of the DLL files instructions 📄</summary>
 
-6. Re-launch Demeo and you should see the HouseRules panel to the right of the main menu in the environment.
+> ⚠️ All of the mod files must be placed in their proper directory otherwise the mod will not work properly. ⚠️
+>
+>The files all go in the directories mirrored by the ZIP file, so the HouseRules files must be placed in the `\Mods\` folder created by MelonLoader:
+> ```
+>HouseRules_Core.dll
+>HouseRules_Essentials.dll
+>HouseRules_Configuration.dll
+>```
+>
+> While the file `Newtonsoft.JSON.dll` goes into the `\UserLibs` folder.\
+>
+> 🚨 If you do not see a `\Mods` or `\UserLibs` folder(s) you will need to make sure [MelonLoader](https://wiki.demeomods.xyz/) is installed properly.
+</details>
+
+5. Run Demeo, this will create the default configuration for the mod to run. Once loading has completed you may close the game.
+
+6. Re-launch Demeo and you should see the HouseRules panel to the right of the Main Menu in the environment.
 
 <details>
-  <summary>How to verify Mod loaded after launch ℹ️ </summary>
+  <summary>How to verify the mod is installed properly ℹ️ </summary>
 
 >Locate the `melonloader.cfg` file within the `\UserData\` directory within the Demeo install directory. It should contain the following text:
 >```
@@ -71,10 +100,10 @@ _Note the `Newtonsoft.JSON.dll` file goes into the `\UserLibs\` folder in the sa
 >loadRulesetsFromConfig = true
 >```
 >
->If the file does not exist or the text is not located there then the mods has not been properly installed.
+> 🚨 If the file does not exist or the text is not in the file then the HouseRule mod has not been properly configured.
 </details>
 
-
+🚨🛑 __IMPORTANT__ - During gameplay client machines will update their board state internally - They are sent frequent updates from the host to resynchronize the board states. Some rules may cause temporary inconsistencies with clients seeing a different board view to the host. These inconsistencies are generally short lived and do not adversely affect gameplay.🛑🚨
 
 ## Rules and Rulesets
 The mod comes equipped with play-tested rules and rulesets for players to use in creating custom Private or Skirmish games within Demeo. A player can also use the rules contained within HouseRules to create their own custom rulesets by creating a JSON configuration file of their very own.
