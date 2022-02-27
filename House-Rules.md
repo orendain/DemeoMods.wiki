@@ -125,7 +125,6 @@ Rules below work in both Private Multiplayer and Skirmish game modes:
 - __CardAdditionOverriddenRule__: Overrides the lists of cards which players receive from chests & karma
 - __CardEnergyFromAttackMultipliedRule__: Card energy from attack is multiplied
 - __CardEnergyFromRecyclingMultipliedRule__: Card energy from recycling is multiplied
-- __CardLimitModifiedRule__: Card limit is modified
 - __CardSellValueMultipliedRule__: Card sell values are multiplied
 - __EnemyAttackScaledRule__: Enemy ⚔️attack⚔️ damage is scaled
 - __EnemyDoorOpeningDisabledRule__: Enemy 🚪door🚪 opening ability disabled
@@ -144,6 +143,7 @@ Rules below work in both Private Multiplayer and Skirmish game modes:
 - __StatusEffectConfigRule__: The parameters of different StatusEffects (🔥Torch, 🤢Poison, 🥶Frozen) can be overridden
 
 🚧 The following rules are _Skirmish-only and DO NOT work properly in multiplayer games._ 🚧
+- __CardLimitModifiedRule__: Card limit is modified
 - __AbilityRandomPieceListRule__: The randomPieceList for Abilities is adjusted
 - __RatNestsSpawnGoldRule__: Rat nests spawn 💰gold💰 
 
