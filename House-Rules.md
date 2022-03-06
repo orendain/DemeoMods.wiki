@@ -204,15 +204,17 @@ _"No surprises in the dark or coming through doors."_
 - No monster respawns
 - Monsters cannot open doors
 
-#### Quick and the Dead 🚧 Skirmish-only 🚧
+#### Quick and the Dead 
 _"A mode with a small hand but fast turnaround time on cards means you need to not hesitate."_
+- 🚧 Skirmish-only 🚧
 - Card recycle value increased 50%
 - Card mana generation increased 50%
 - Hand size reduced to 7 cards
 
 
-#### Hoarders 🚧 Skirmish-only 🚧
+#### Hoarders
 _"A large hand size but you may not get them fast enough."_
+- 🚧 Skirmish-only 🚧
 - Card recycle value increased 50%
 - Card mana generation value decreased 10%
 - Hand size increased to 22 cards
