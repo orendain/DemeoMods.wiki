@@ -18,9 +18,9 @@ This is possible because while the mod does require a PC VR client on either the
 
 We hope to add mod loading within local devices (i.e. Quest headset) possibly in the future. The non-VR client, Demeo PC Edition, should be fully supported once it comes inline with the current VR client to become cross play compatible.
 
-### Installation
+## Installation
 
-> Note: Only PC VR client versions either Oculus or Steam of Demeo are currently supported.\
+> Note: Only PC VR client versions, Oculus or Steam, of Demeo are currently supported.\
 > E.g., playing on a Quest2 works but only when linked to a PC.
 >
 > __Only the player hosting the game has to have the mod installed, all other players can simply join to participate in a modified game regardless of client or device.__
@@ -77,7 +77,7 @@ We hope to add mod loading within local devices (i.e. Quest headset) possibly in
 
 🚨🛑 __IMPORTANT__ - During gameplay client machines will update their board state internally - They are sent frequent updates from the host to resynchronize the board states. Some rules may cause temporary inconsistencies with clients seeing a different board view to the host. These inconsistencies are generally short lived and do not adversely affect gameplay.🛑🚨
 
-## Troubleshooting Installation
+### Troubleshooting Installation
 
 <details>
   <summary>How to verify the MelonLoader is installed ℹ️ </summary>
