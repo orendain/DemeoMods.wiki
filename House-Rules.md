@@ -36,7 +36,7 @@ We hope to add mod loading within local devices (i.e. Quest headset) possibly in
 
 2. **You then must run Demeo**, you will see the MelonLoader launcher run and then the game will begin loading. Verify that MelonLoader installed properly by looking for the panel to your left in the environment, if present you may close the game to proceed to the next step.\
 \
-⚠️_Note you __must run__ Demeo at least once after installation and the MelonLauncher will then run each time you start the game._
+⚠️ _Note you __must run__ Demeo at least once after installation and the MelonLauncher will then run each time you start the game._
 
 3. Download the [HouseRules v1.0](https://github.com/orendain/DemeoMods/releases/download/v1.0.0-houserules/HouseRules.zip) ZIP file or visit the [releases page](https://github.com/orendain/DemeoMods/releases) for the current version.
 
