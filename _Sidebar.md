@@ -1,3 +1,6 @@
+## Mod Documentation
+[HouseRules](https://github.com/orendain/DemeoMods/wiki/House-Rules)
+
 ## Downloads
 [Download Latest Releases](https://github.com/orendain/DemeoMods/releases)
 
