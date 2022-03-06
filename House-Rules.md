@@ -34,24 +34,8 @@ We hope to add mod loading within local devices (i.e. Quest headset) possibly in
 >Please see detailed instructions for [MelonLoader installation](https://github.com/orendain/DemeoMods/wiki#installation) that is required for all Demeo Mods.
 </details>
 
-2. Run Demeo, you will see the MelonLoader launcher run and then the game will begin loading. Verify that MelonLoader installed properly by looking for the panel to your left in the environment, if present you may close the game to proceed to the next step.\
+2. **Run Demeo**, you will see the MelonLoader launcher run and then the game will begin loading. Verify that MelonLoader installed properly by looking for the panel to your left in the environment, if present you may close the game to proceed to the next step.\
 _Note the MelonLauncher will now run each time you start the game._
-
-<details>
-  <summary>How to verify the MelonLoader is installed ℹ️ </summary>
-
-> You will see the MelonLoader UI panel to the left of the main menu in the VR environment.
->
->Or you can manually check for the following directories listed within your Demeo game install directory:
->```
->\MelonLoader
->\Mods
->\UserData
->\UserLibs
->```
->
-> 🚨 If any of these directories are missing then MelonLoader will not work properly.
-</details>
 
 3. Download the [HouseRules v1.0](https://github.com/orendain/DemeoMods/releases/download/v1.0.0-houserules/HouseRules.zip) ZIP file or visit the [releases page](https://github.com/orendain/DemeoMods/releases) for the current version.
 
@@ -88,22 +72,38 @@ _Note the MelonLauncher will now run each time you start the game._
 > 🚨 If you do not see a `\Mods` or `\UserLibs` folder(s) you will need to make sure [MelonLoader](https://wiki.demeomods.xyz/) is installed properly.
 </details>
 
-5. Run Demeo, this will create the default configuration for the mod to run. If the mod loaded correctly you will see HouseRules UI panel on the right side of the main menu in the VR environment. 
+5. **Run Demeo**, this will create the default configuration for the mod to run. If the mod loaded correctly you will see HouseRules UI panel on the right side of the main menu in the VR environment.
+
+🚨🛑 __IMPORTANT__ - During gameplay client machines will update their board state internally - They are sent frequent updates from the host to resynchronize the board states. Some rules may cause temporary inconsistencies with clients seeing a different board view to the host. These inconsistencies are generally short lived and do not adversely affect gameplay.🛑🚨
+
+## Troubleshooting Installation
+
+<details>
+  <summary>How to verify the MelonLoader is installed ℹ️ </summary>
+
+> You will see the MelonLoader UI panel to the left of the main menu in the VR environment. You can also check manually for the following directories listed within your Demeo game install directory:
+>```
+>\MelonLoader
+>\Mods
+>\UserData
+>\UserLibs
+>```
+>
+> 🚨 If any of these directories are missing then MelonLoader will not work properly. Please close Demeo and re-install via the [MelonLoader Installer](https://github.com/LavaGang/MelonLoader/releases/download/v0.5.3/MelonLoader.Installer.exe).
+</details>
 
 <details>
   <summary>How to verify the mod is installed properly ℹ️ </summary>
 
->If you do not see the HouseRules UI panel you can make sure it is installed properly by locating the `melonloader.cfg` file within the `\UserData\` directory within the Demeo install directory. It should contain the following text:
+>If you do not see the HouseRules UI panel to the right of the Main Menu you can make sure it is installed properly by locating the `melonloader.cfg` file within the `\UserData\` directory within the Demeo install directory. It should contain the following text:
 >```
 >[HouseRules]
 >defaultRuleset = ""
 >loadRulesetsFromConfig = true
 >```
 >
-> 🚨 If the file does not exist or the text is not in the file then the HouseRule mod has not been properly configured.
+> 🚨 If the file does not exist or the text is not in the file then the HouseRule mod has not been properly configured. You may also need to verify the files have been located in the proper folders for the mod. Please see the details under Step 4 titled 'Manual install of the DLL files instructions 📄' for the file and folder locations.
 </details>
-
-🚨🛑 __IMPORTANT__ - During gameplay client machines will update their board state internally - They are sent frequent updates from the host to resynchronize the board states. Some rules may cause temporary inconsistencies with clients seeing a different board view to the host. These inconsistencies are generally short lived and do not adversely affect gameplay.🛑🚨
 
 ## Rules and Rulesets
 The mod comes equipped with play-tested rules and rulesets for players to use in creating custom Private or Skirmish games within Demeo. A player can also use the rules contained within HouseRules to create their own custom rulesets by creating a JSON configuration file of their very own.
@@ -113,7 +113,6 @@ The mod comes equipped with play-tested rules and rulesets for players to use in
 
 >See the [HouseRules_Essentials readme](https://github.com/orendain/DemeoMods/HouseRules_Essentials/README.md) for a list of all predefined rules and rulesets.
 </details>
-
 
 ### Rules 
 As rules are created we will update the list below. These are all the play tested rules contained within the mod present for the players use. If you would like to learn about the JSON configuration and in-depth details of each rule [visit the ReadMe file for HouseRules Essentials](https://github.com/orendain/DemeoMods/blob/v1.0.0-houserules/HouseRules_Essentials/README.md) to do so.
