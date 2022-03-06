@@ -34,7 +34,7 @@ We hope to add mod loading within local devices (i.e. Quest headset) possibly in
 >Please see detailed instructions for [MelonLoader installation](https://github.com/orendain/DemeoMods/wiki#installation) that is required for all Demeo Mods.
 </details>
 
-2. **Run Demeo**, you will see the MelonLoader launcher run and then the game will begin loading. Verify that MelonLoader installed properly by looking for the panel to your left in the environment, if present you may close the game to proceed to the next step.\
+2. **You then must run Demeo**, you will see the MelonLoader launcher run and then the game will begin loading. Verify that MelonLoader installed properly by looking for the panel to your left in the environment, if present you may close the game to proceed to the next step.\
 _Note the MelonLauncher will now run each time you start the game._
 
 3. Download the [HouseRules v1.0](https://github.com/orendain/DemeoMods/releases/download/v1.0.0-houserules/HouseRules.zip) ZIP file or visit the [releases page](https://github.com/orendain/DemeoMods/releases) for the current version.
@@ -72,7 +72,7 @@ _Note the MelonLauncher will now run each time you start the game._
 > 🚨 If you do not see a `\Mods` or `\UserLibs` folder(s) you will need to make sure [MelonLoader](https://wiki.demeomods.xyz/) is installed properly.
 </details>
 
-5. **Run Demeo**, this will create the default configuration for the mod to run. If the mod loaded correctly you will see HouseRules UI panel on the right side of the main menu in the VR environment.
+5. **You then must run Demeo**, this will create the default configuration for the mod to run. If the mod loaded correctly you will see HouseRules UI panel on the right side of the main menu in the VR environment.
 
 🚨🛑 __IMPORTANT__ - During gameplay client machines will update their board state internally - They are sent frequent updates from the host to resynchronize the board states. Some rules may cause temporary inconsistencies with clients seeing a different board view to the host. These inconsistencies are generally short lived and do not adversely affect gameplay.🛑🚨
 
