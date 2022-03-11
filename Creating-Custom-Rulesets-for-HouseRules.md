@@ -19,7 +19,7 @@ For our first custom ruleset we will use three rules: `EnemyRespawnDisabledRule`
   <b>Description</b>: Enemy respawns are disabled
   - Config accepts bool e.g `true`  
 
-  ###### _Example JSON config for EnemyRespawnDisabledRule_
+  _Example JSON config for EnemyRespawnDisabledRule_
 
   ```json
   {
@@ -37,7 +37,7 @@ For our first custom ruleset we will use three rules: `EnemyRespawnDisabledRule`
   - Config accepts float e.g. `1.3`
 
 
-  ###### _Example JSON config for CardEnergyFromAttackMultipliedRule_
+  _Example JSON config for CardEnergyFromAttackMultipliedRule_
 
   ```json
   {
