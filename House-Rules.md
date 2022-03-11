@@ -220,28 +220,6 @@ _"A large hand size but you may not get them fast enough."_
 - Hand size increased to 22 cards
 
 
+## Creating Custom Rulesets
 
-## Creating custom Rulesets
-In order to create custom rules you must create a JSON configuration file and then stored within the game directory `<GAME_DIR>/UserData/HouseRules/<rulesetname>.json`. It is currently necessary to select the ruleset to be load by editing the `MelonloaderPreferences.cfg` file before starting the game.
-
-There is an example [LuckyDip Ruleset](../docs/LuckyDip.json) which uses many different rules for rapid gameplay that provided as a guide to help you get started. You can also use the [Setting Reference](https://github.com/orendain/DemeoMods/blob/v1.0.0-houserules/docs/SettingsReference.md) which contains lists of all different `BehaviourIDs`, `AbilityKeys` and other data types used by the Rules.
-
-## Get in Touch
-We have a dedicated [HouseRules Discord Channel ![Discord](https://img.shields.io/discord/841011788195823626.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/N9DZB5ebmj) to chat about gameplay, new rule ideas, report bugs or maybe get involved with writing some new rules. Come over and say 👋 'Hi' 👋
-
-
-<details>
-  <summary><i>Show Example JSON config for AbilityAoeAdjustedRule</i></summary>
-
-  ```json
-  {
-    "Rule": "AbilityAoeAdjustedRule",
-    "Config": {
-      "StrengthenCourage": 1,
-      "Strength": 1,
-      "Speed": 1,
-      "Heal": 1,
-    }
-  },
-  ```
-</details>
+Please visit the Creating Custom Rulesets page for complete details.
