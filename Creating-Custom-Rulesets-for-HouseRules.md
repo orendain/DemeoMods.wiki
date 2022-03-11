@@ -138,6 +138,6 @@ The ending brackets this closes the `"Rules": [ ]` and the actual JSON content i
 ```
 
 # Example Custom Ruleset
-You can view a complete Custom Ruleset as a JSON file by viewing the [LuckyDip.json file](https://github.com/orendain/DemeoMods/blob/main/docs/rulesets/LuckyDip.json) saving this as a JSON file will allow you to play this Custom Ruleset in addition to the default ones. 
+You can view a exmaple custom ruleset by viewing the [LuckyDip.json file](https://github.com/orendain/DemeoMods/blob/main/docs/rulesets/LuckyDip.json) which can be saved as a JSON file which will allow you to play this custom ruleset in addition to the default ones. 
 
 You might also edit or alter this JSON file to create your own ruleset while learning how to use the proper formatting.
