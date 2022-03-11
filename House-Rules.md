@@ -222,4 +222,4 @@ _"A large hand size but you may not get them fast enough."_
 
 ## Creating Custom Rulesets
 
-Please visit the [Creating Custom Rulesets page](https://github.com/orendain/DemeoMods/wiki/HouseRules-Creating-Custom-Rulesets) for complete details.
+Please visit the [Creating Custom Rulesets page](https://github.com/orendain/DemeoMods/wiki/Creating-Custom-Rulesets-for-HouseRules) for complete details.
