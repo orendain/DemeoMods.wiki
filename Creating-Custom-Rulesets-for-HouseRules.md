@@ -76,6 +76,8 @@ Our JSON file will always start out with the same format and components: Name, D
 }
 ```
 
+You can use any Name and Description between the quotation marks, however the mod has a character limit for in-game display so it is recommend to keep these brief. Rules is where will insert the desired rules for our custom rulesets. So let's see how that looks.
+
 ## Adding Rules
 You will then need to add your Rules with their proper configuration. Within the area between `"Rules": [  ]` shown below:
 
@@ -88,13 +90,50 @@ You will then need to add your Rules with their proper configuration. Within the
       "Rule": "EnemyRespawnDisabledRule",
       "Config": true
     },
+```
+
+Our first rule `EnemyRespawnDisabledRule` has been inserted, it is a bool value using true/false. As we want to disable monster respawns we set it to true to disable respawns. Note that it is in brackets and as another rule follows there is a comma after the last bracket.
+
+```json
     {
      "Rule": "CardEnergyFromAttackMultipliedRule",
       "Config": 1.5
     },
+```
+
+Our second rule `CardEnergyFromAttackMultipliedRule` has been inserted, it uses a float value meaning that value is multiplied against the default value. We have set this to 1.5 which means the default value will be multiplied by 1.5 or increasing the value by 50%. Again notice that it is in brackets and as another rule follows there is a comma after the last bracket.
+
+```json
     {
      "Rule": "CardAdditionOverridden",
      "HeroGuardian": ["Whirlwind", "Charge", "CallCompanion", "Heal"]
+    }
+```
+
+Our last rule `CardAdditionOverridden` has been inserted, it uses a Dictionary value meaning we have to give PieceName and its assigned values which are Ability Names. In this case we have used `HeroGuardian` as the PieceName with the Abilities `"Whirlwind", "Charge", "CallCompanion", "Heal"` which will modify the Guardians starting hand to those cards. As this is the last rule we do not need a comma after the rule bracket.
+
+```json
+  ]
+}
+```
+This is the ending brackets this closes the `"Rules": [ ]` and the actual JSON content itself with the `}` bracket. The completely assembled code would look like below:
+
+```json
+{
+  "Name": "My First Custom Ruleset",
+  "Description": "No respawns, more energy, and a crazy Guardian hand",
+  "Rules": [
+    {
+      "Rule": "EnemyRespawnDisabledRule",
+      "Config": true
+    },
+    {
+      "Rule": "CardEnergyFromAttackMultipliedRule",
+      "Config": 1.5
+    },
+    {
+      "Rule": "CardAdditionOverridden",
+      "HeroGuardian": ["Whirlwind", "Charge", "CallCompanion", "Heal"]
     }
   ]
 }
