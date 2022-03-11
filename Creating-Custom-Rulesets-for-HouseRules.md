@@ -1,0 +1,104 @@
+# What is a Custom Ruleset
+A custom ruleset is a player made set of rules using HouseRules that is not included in the default rulesets. These are JSON files that contains all the data and rules necessary to load a ruleset via HouseRules using the available rules within the mod. 
+
+# How to create a Custom Ruleset
+To create a custom Ruleset for HouseRules you will need to create a JSON file that contains all the necessary information and place it in the `<GAME_DIR>\UserData\HouseRules\` folder as a JSON file `<file name>.json`. You can use Notepad or equivalent text editor to create the file so long as the formatting is correct and file is saved as a `*.json` file.
+
+We will follow a simple guide below to create our first Custom Ruleset.
+
+## Choose your Rules
+You will need to use the available rules within HouseRules to create a custom ruleset. You can find a complete listing of available rules within the HouseRules Essentials README under [Rules and Configurations](https://github.com/orendain/DemeoMods/blob/main/HouseRules_Essentials/README.md#rules-and-configurations) which includes a description and documentation of their JSON format for configuration.
+
+You may also want to reference the [Settings Reference](https://github.com/orendain/DemeoMods/blob/main/docs/SettingsReference.md) which contains lists of all different `BehaviourIDs`, `AbilityKeys` and other data types used by the Rules as well to see what options or parameters are available for customization.
+
+For our first custom ruleset we will use three rules: `EnemyRespawnDisabledRule`, `CardEnergyFromAttackMultipliedRule`, and `CardAdditionOverridden`. Again you view the [Rules and Configurations](https://github.com/orendain/DemeoMods/blob/main/HouseRules_Essentials/README.md#rules-and-configurations) under the HouseRules Essentials README but we have included these three below for faster reference:
+
+<details>
+  <summary><b>Show EnemyRespawnDisabledRule</b></summary>
+
+  <b>Description</b>: Enemy respawns are disabled
+  - Config accepts bool e.g `true`  
+
+  ###### _Example JSON config for EnemyRespawnDisabledRule_
+
+  ```json
+  {
+    "Rule": "EnemyRespawnDisabledRule",
+    "Config": true
+  },
+  ```
+</details>
+
+<details>
+  <summary><b>Show CardEnergyFromAttackMultipliedRule</b></summary>
+
+  <b>Description</b>: Card energy from attack is multiplied
+  - Multiply how quickly the mana bar fills up when you attack enemies.
+  - Config accepts float e.g. `1.3`
+
+
+  ###### _Example JSON config for CardEnergyFromAttackMultipliedRule_
+
+  ```json
+  {
+    "Rule": "CardEnergyFromAttackMultipliedRule",
+    "Config": 2.0
+  },
+  ```
+</details>
+
+<details>
+  <summary>Show <b>CardAdditionOverriddenRule</b></summary>
+
+  <b>Description</b>: Overrides the lists of cards which players receive from chests & karma 
+  - The default card allocation mechanism is intercepted changed to use a user-defined list of cards.
+  - Config accepts Dictionary of PieceNames and lists of ability strings.. `{ "PieceName1": ["Ability1", "Ability2"], "PieceName2": ["Ability3", "Ability4"] }` 
+
+  ```json
+  {
+    "Rule": "CardAdditionOverridden",
+    "Config": {
+      "HeroSorcerer": ["Strength", "Speed", "Bone", "Fireball", "Freeze", "SodiumHydroxide", "Teleport", "GodsFury", "RevealPath"],
+      "HeroGuardian": ["Whirlwind", "Charge", "CallCompanion", "Heal"],
+    }
+  },
+  ```
+</details>
+
+## Creating your JSON file
+Our JSON file will always start out with the same format and components: Name, Description, and Rules.
+
+```json
+{
+  "Name": "My First Custom Ruleset",
+  "Description": "No respawns, more energy, and a crazy Guardian hand",
+  "Rules": [  ]
+}
+```
+
+## Adding Rules
+You will then need to add your Rules with their proper configuration. Within the area between `"Rules": [  ]` shown below:
+
+```json
+{
+  "Name": "My First Custom Ruleset",
+  "Description": "No respawns, more energy, and a crazy Guardian hand",
+  "Rules": [
+    {
+      "Rule": "EnemyRespawnDisabledRule",
+      "Config": true
+    },
+    {
+     "Rule": "CardEnergyFromAttackMultipliedRule",
+      "Config": 1.5
+    },
+    {
+     "Rule": "CardAdditionOverridden",
+     "HeroGuardian": ["Whirlwind", "Charge", "CallCompanion", "Heal"]
+    }
+  ]
+}
+```
+
+# Example Custom Ruleset
+You can view a complete Custom Ruleset as a JSON file by viewing the [LuckyDip.json file](https://github.com/orendain/DemeoMods/blob/main/docs/rulesets/LuckyDip.json) taking the text here and saving it as a JSON file will allow you to play this Custom Ruleset in addition to the included ones. You might also edit or alter this JSON file to create your own ruleset and play with the proper formatting.
