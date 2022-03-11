@@ -108,15 +108,13 @@ Our second rule `CardEnergyFromAttackMultipliedRule` has been inserted, it uses 
      "Rule": "CardAdditionOverridden",
      "HeroGuardian": ["Whirlwind", "Charge", "CallCompanion", "Heal"]
     }
+  ]
+}
 ```
 
 Our last rule `CardAdditionOverridden` has been inserted, it uses a Dictionary value meaning we have to give PieceName and its assigned values which are Ability Names. In this case we have used `HeroGuardian` as the PieceName with the Abilities `"Whirlwind", "Charge", "CallCompanion", "Heal"` which will modify the Guardians starting hand to those cards. As this is the last rule we do not need a comma after the rule bracket.
 
-```json
-  ]
-}
-```
-This is the ending brackets this closes the `"Rules": [ ]` and the actual JSON content itself with the `}` bracket. The completely assembled code would look like below:
+The ending brackets this closes the `"Rules": [ ]` and the actual JSON content itself with the `}` bracket. The completely assembled code would look like below:
 
 ```json
 {
