@@ -1,5 +1,7 @@
 # What is a Custom Ruleset
-A custom ruleset is a player made set of rules using HouseRules that is not included in the default rulesets. These are JSON files that contains all the data and rules necessary to load a ruleset via HouseRules using the available rules within the mod. 
+Custom rulesets are text files that contain player created rule configurations that are not part of the default HouseRules mod. The text files contain list of rules and the settings for those rules in a format called JSON. Any text-based rulesets found at startup are listed on the in-game menu.
+
+If you would like to learn more specifics about JSON we recommend visiting [W3 Schools JSON Introduction](https://www.w3schools.com/js/js_json_intro.asp).
 
 # How to create a Custom Ruleset
 To create a custom Ruleset for HouseRules you will need to create a JSON file that contains all the necessary information and place it in the `<GAME_DIR>\UserData\HouseRules\` folder as a JSON file `<file name>.json`. You can use Notepad or equivalent text editor to create the file so long as the formatting is correct and file is saved as a `*.json` file.
@@ -112,7 +114,7 @@ Our second rule `CardEnergyFromAttackMultipliedRule` has been inserted, it uses 
 }
 ```
 
-Our last rule `CardAdditionOverridden` has been inserted, it uses a Dictionary value meaning we have to give PieceName and its assigned values which are Ability Names. In this case we have used `HeroGuardian` as the PieceName with the Abilities `"Whirlwind", "Charge", "CallCompanion", "Heal"` which will modify the Guardians starting hand to those cards. As this is the last rule we do not need a comma after the rule bracket.
+Our last rule `CardAdditionOverridden` has been inserted, it uses a Dictionary value meaning we have to give PieceName and its assigned values which are Ability Names. In this case we have used `HeroGuardian` as the PieceName with the Abilities `"Whirlwind", "Charge", "CallCompanion", "Heal"` which will modify the cards the Guardian receives when opening chests and the card meters. As this is the last rule we do not need a comma after the rule bracket.
 
 The ending brackets this closes the `"Rules": [ ]` and the actual JSON content itself with the `}` bracket. The completely assembled code would look like below:
 
