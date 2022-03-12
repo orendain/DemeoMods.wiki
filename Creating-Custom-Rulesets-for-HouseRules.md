@@ -103,18 +103,22 @@ Our first rule `EnemyRespawnDisabledRule` has been inserted, it is a bool value 
     },
 ```
 
-Our second rule `CardEnergyFromAttackMultipliedRule` has been inserted, it uses a float value meaning that value is multiplied against the default value. We have set this to 1.5 which means the default value will be multiplied by 1.5 or increasing the value by 50%. Again notice that it is in brackets and as another rule follows there is a comma after the last bracket.
+Our second rule `CardEnergyFromAttackMultipliedRule` has been inserted, it uses a decimal value that is multiplied against the default value. We have set this to 1.5 which means the default value will be multiplied by 1.5 which will increase the value by 50%. If we wished to decrease the value we would multiple by a value less than 1 say 0.80 this would mean a 20% decrease to the default value.
+
+Again notice that it is in brackets and as another rule follows there is a comma after the last bracket.
 
 ```json
     {
      "Rule": "CardAdditionOverridden",
-     "HeroGuardian": ["Whirlwind", "Charge", "CallCompanion", "Heal"]
+     "Config": {
+                   "HeroGuardian": ["Whirlwind", "Charge", "CallCompanion", "Heal"]
+      }
     }
 ```
 
-Our last rule `CardAdditionOverridden` has been inserted, it uses a Dictionary value meaning we have to give PieceName and its assigned values which are Ability Names. In this case we have used `HeroGuardian` as the PieceName with the Abilities `"Whirlwind", "Charge", "CallCompanion", "Heal"` which will modify the cards the Guardian receives when opening chests and the card meters. As this is the last rule we do not need a comma after the rule bracket.
+Our last rule `CardAdditionOverridden` has been inserted, its Config accepts PieceNames and their list of ability strings. In this case we have used `HeroGuardian` as the PieceName with the Abilities `"Whirlwind", "Charge", "CallCompanion", "Heal"` which will modify the cards a Guardian receives when opening chests and the card meters. This is done between the brackets of `"Config": { }` as we are providing the PieceName and multiple ability string values.
 
-The ending brackets are still need to close the `"Rules": [ ]` and the actual JSON content itself with the `}` bracket. The completely assembled code would look like below:
+As this is the last rule we do not need a comma after the closing rule bracket. The ending brackets are still need to close the `"Rules": [ ]` and the actual JSON content itself with the `}` bracket. The completely assembled code would look like below:
 
 ```json
 {
@@ -138,6 +142,9 @@ The ending brackets are still need to close the `"Rules": [ ]` and the actual JS
 ```
 
 # Example Custom Ruleset
-You can view a exmaple custom ruleset by viewing the [LuckyDip.json file](https://github.com/orendain/DemeoMods/blob/main/docs/rulesets/LuckyDip.json) which can be saved as a JSON file which will allow you to play this custom ruleset in addition to the default ones. 
+You can view example custom rulesets which can be saved as a JSON file for your use, as a source for creating your own custom ruleset, or for reviewing a source of proper formatting. We would recommend reviewing these and determining what they do as well to gain a better understanding of the rules available.
 
-You might also edit or alter this JSON file to create your own ruleset while learning how to use the proper formatting.
+- [Area Buff](https://github.com/orendain/DemeoMods/blob/main/docs/rulesets/3x3%20Potions%20and%20Buffs.json) - Increase the range of positive effects
+- [Better Sorcerer](https://github.com/orendain/DemeoMods/blob/main/docs/rulesets/Better%20Sorcerer.json) - A simple ruleset to #STS
+- [LuckyDip](https://github.com/orendain/DemeoMods/blob/main/docs/rulesets/LuckyDip.json) - Lengthy and complex ruleset 
+
