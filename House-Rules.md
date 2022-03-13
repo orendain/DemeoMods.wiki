@@ -153,9 +153,10 @@ The mod comes with pre-defined rulesets using the mods curated rules. A ruleset 
 #### The Swirl
 _"Only poison, fireballs and vortexes. Health and POIs aplenty, but must defeat all enemies to escape."_
 - Increased player health to 50
-- Increased Card recycle value
+- Increased POIs every level
+- Speed and Strength potions have a 3x3 AoE
+- Monster respawns disabled
 - Cannot exit the map until all monsters are dead
-- Monster Spawns disabled
 - Card Hand is only [Poison Bomb](https://demeo.fandom.com/wiki/Poison_Bomb), [Fireball](https://demeo.fandom.com/wiki/Fireball), and [Vortex](https://demeo.fandom.com/wiki/Vortex)
 
 
