@@ -1,5 +1,8 @@
 ## Mod Documentation
-[HouseRules](https://github.com/orendain/DemeoMods/wiki/House-Rules)\
+[HouseRules](https://github.com/orendain/DemeoMods/wiki/House-Rules#about-houserules)
+- [Installation](https://github.com/orendain/DemeoMods/wiki/House-Rules#installation)
+- [Rules and Rulesets](https://github.com/orendain/DemeoMods/wiki/House-Rules#rules-and-rulesets)
+
 [Creating Custom Rulesets](https://github.com/orendain/DemeoMods/wiki/Creating-Custom-Rulesets-for-HouseRules)
 
 ## Downloads
