@@ -1,1 +1,1 @@
-[Install MelonLoader](https://wiki.demeomods.xyz/) | [Download Latest Demeo Mods](https://github.com/orendain/DemeoMods/releases)
+[Install MelonLoader](https://wiki.demeomods.xyz/) | [Download Latest Demeo Mods](https://github.com/orendain/DemeoMods/releases) | [Leave Ruleset Feedback](https://forms.gle/ZrRa2kk9ujiYmh2k9)
