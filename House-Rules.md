@@ -34,13 +34,9 @@ We hope to add mod loading within local devices (i.e. Quest headset) possibly in
 >Please see detailed instructions for [MelonLoader installation](https://github.com/orendain/DemeoMods/wiki#installation) that is required for all Demeo Mods.
 </details>
 
-2. **You then must run Demeo**, you will see the MelonLoader launcher run and then the game will begin loading. Verify that MelonLoader installed properly by looking for the panel to your left in the environment, if present you may close the game to proceed to the next step.\
-\
-⚠️ _Note you __must run__ Demeo at least once after installation and the MelonLauncher will then run each time you start the game._
+2. Download the [HouseRules v1.1.0](https://github.com/orendain/DemeoMods/releases/download/v1.1.0-houserules/HouseRules_1.1.0.zip) ZIP file or visit the [releases page](https://github.com/orendain/DemeoMods/releases) for the current version.
 
-3. Download the [HouseRules v1.0](https://github.com/orendain/DemeoMods/releases/download/v1.0.0-houserules/HouseRules.zip) ZIP file or visit the [releases page](https://github.com/orendain/DemeoMods/releases) for the current version.
-
-4. Unzip the HouseRules ZIP file to your Demeo game install directory, otherwise refer to the manual installation notes below.
+3. Unzip the HouseRules ZIP file to your Demeo game install directory, otherwise refer to the manual installation notes below.
 
 <details>
   <summary>View common game install directory locations ℹ️ </summary>
@@ -73,7 +69,7 @@ We hope to add mod loading within local devices (i.e. Quest headset) possibly in
 > 🚨 If you do not see a `\Mods` or `\UserLibs` folder(s) you will need to make sure [MelonLoader](https://wiki.demeomods.xyz/) is installed properly.
 </details>
 
-5. **You then must run Demeo**, this will create the default configuration for the mod to run. If the mod loaded correctly you will see HouseRules UI panel on the right side of the main menu in the VR environment.
+4. If the mod loaded correctly you will see HouseRules UI panel on the right side of the main menu in the VR environment.
 
 🚨🛑 __IMPORTANT__ - During gameplay client machines will update their board state internally - They are sent frequent updates from the host to resynchronize the board states. Some rules may cause temporary inconsistencies with clients seeing a different board view to the host. These inconsistencies are generally short lived and do not adversely affect gameplay.🛑🚨
 
