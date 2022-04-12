@@ -41,14 +41,22 @@ We hope to add mod loading within local devices (i.e. Quest headset) possibly in
 <details>
   <summary>View common game install directory locations ℹ️ </summary>
 
->Steam Default location:
+>Steam Default locations:
 >```
->C:\Program Files\Steam\steamapps\common\demeo\
+>VR Edition
+>C:\Program Files\Steam\steamapps\common\Demeo\
+>
+>PC Edition
+>C:\Program Files\Steam\steamapps\common\Demeo - PC Edition\
 >```
 
->Oculus Default location:
+>Oculus Default locations:
 >```
->C:\Program Files\Oculus\Software\Software\resolution-games-demeo\
+> VR Edition
+>C:\Program Files\Oculus\Software\Software\resolution-games-demeo\Demeo VR\
+>
+> PC Edition
+>C:\Program Files\Oculus\Software\Software\resolution-games-demeo\Demeo PC Edition\
 >```
 </details>
 
