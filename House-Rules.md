@@ -8,7 +8,7 @@ So what does HouseRules do? Well it applies customizations to many settings, val
 <details>
   <summary>Developer Details ℹ️ </summary>
 
->See the [HouseRules_Core readme](https://github.com/orendain/DemeoMods/HouseRules_Core/README.md) for information about the HouseRules framework.
+>See the [HouseRules_Core readme](https://github.com/orendain/DemeoMods/blob/main/HouseRules_Core/README.md) for information about the HouseRules framework.
 </details>
 
 ### How it works
