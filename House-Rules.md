@@ -34,7 +34,7 @@ We hope to add mod loading within local devices (i.e. Quest headset) possibly in
 >Please see detailed instructions for [MelonLoader installation](https://github.com/orendain/DemeoMods/wiki#installation) that is required for all Demeo Mods.
 </details>
 
-2. Download the [HouseRules v1.2.0](https://github.com/orendain/DemeoMods/releases/download/v1.2.0-houserules/HouseRules_1.2.0.zip) ZIP file or visit the [releases page](https://github.com/orendain/DemeoMods/releases) for the current version.
+2. Download the [HouseRules v1.3.0](https://github.com/orendain/DemeoMods/releases/download/v1.3.0-houserules/HouseRules_1.3.0.zip) ZIP file or visit the [releases page](https://github.com/orendain/DemeoMods/releases) for the current version.
 
 3. Unzip the HouseRules ZIP file to your Demeo game install directory, otherwise refer to the manual installation notes below.
 
@@ -120,7 +120,7 @@ The mod comes equipped with play-tested rules and rulesets for players to use in
 </details>
 
 ### Rules 
-As rules are created we will update the list below. These are all the play tested rules contained within the mod present for the players use. If you would like to learn about the JSON configuration and in-depth details of each rule [visit the ReadMe file for HouseRules Essentials](https://github.com/orendain/DemeoMods/blob/v1.0.0-houserules/HouseRules_Essentials/README.md) to do so.
+As rules are created we will update the list below. These are all the play tested rules contained within the mod present for the players use. If you would like to learn about the JSON configuration and in-depth details of each rule [visit the ReadMe file for HouseRules Essentials](https://github.com/orendain/DemeoMods/blob/main/HouseRules_Essentials/README.md) to do so.
 
 Rules below work in both Private Multiplayer and Skirmish game modes:
 - __AbilityActionCostAdjustedRule__: Adjusts the casting costs for player abilitites.
