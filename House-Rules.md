@@ -20,7 +20,7 @@ We hope to add mod loading within local devices (i.e. Quest headset) possibly in
 
 ## Installation
 
-> Note: Only PC VR client versions, Oculus or Steam, of Demeo are currently supported.\
+> **Note: Only PC VR client versions, Oculus or Steam, of Demeo are currently supported.**\
 > E.g., playing on a Quest2 works but only when linked to a PC.
 >
 > __Only the player hosting the game has to have the mod installed, all other players can simply join to participate in a modified game regardless of client or device.__
