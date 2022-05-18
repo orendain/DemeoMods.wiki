@@ -100,7 +100,7 @@ We hope to add mod loading within local devices (i.e. Quest headset) possibly in
 <details>
   <summary>How to verify HouseRules mod is installed properly ℹ️ </summary>
 
->If you do not see the HouseRules UI panel to the right of the Main Menu you can make sure it is installed properly by locating the `melonloader.cfg` file within the `\UserData\` directory within the Demeo install directory. It should contain the following text:
+>If you do not see the HouseRules UI panel to the right of the Main Menu you can make sure it is installed properly by locating the `MelonPreferences.cfg` file within the `\UserData\` directory within the Demeo install directory. It should contain the following text:
 >```
 >[HouseRules]
 >defaultRuleset = ""
