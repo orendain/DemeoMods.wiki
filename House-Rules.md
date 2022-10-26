@@ -2,7 +2,7 @@
 _Set your own challenges and be the Dungeon Master of your own game. Make your own rules and challenge your friends._
 
 ## About HouseRules 
-So what does HouseRules do? Well it applies customizations to many settings, values, and toggles used within the existing Demeo code allowing a player to setup their own variation of a standard Demeo game. The name is inspired by the common habit of making up rules for games when playing at home or with friends that aren't actually in the game your playing. The HouseRule framework allows the definition of modular gameplay modifications (or
+So what does HouseRules do? Well it applies customizations to many settings, values, and toggles used within the existing Demeo code allowing a player to setup their own variation of a standard Demeo game. The name is inspired by the common habit of making up rules for games when playing at home or with friends that aren't actually in the game your playing. The HouseRules framework allows the definition of modular gameplay modifications (or
 "rules") and the ability to group them to create custom game-modes (or "rulesets"). 
 
 <details>
