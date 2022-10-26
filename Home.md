@@ -6,23 +6,23 @@ Demeo Mods is a collection of mods for the game [Demeo](https://www.resolutionga
 
 ## Using Demeo Mods
 
-In order to use any of the released Demeo Mods you will need to download and install the MelonLoader application. This works with both the Oculus and Steam PC versions of Demeo. You can find installation instructions for the [MelonLoader application](https://wiki.demeomods.xyz/) and details for modding Demeo yourself on the [Demeo Modding Wiki](https://wiki.demeomods.xyz/).
+In order to use any of the released Demeo Mods you will need to download and install the MelonLoader application. This works with both the Oculus and Steam PC versions of Demeo. You can find [MelonLoader installation](https://github.com/LavaGang/MelonLoader#how-to-use-the-installer) instructions, the latest [MelonLoader update](https://nightly.link/LavaGang/MelonLoader/workflows/build/alpha-development) as well as details for modding Demeo yourself here [Demeo README](https://github.com/orendain/DemeoMods/blob/main/HouseRules_Essentials/README.md).
 
 Currently there is not a native headset method for loading mods into Demeo.
 
 ### Released Mods
 
 The current collection of released mods include:
-* [HouseRules](https://github.com/orendain/DemeoMods/releases/tag/v1.0.0-houserules)
-* [SkipIntro](https://github.com/orendain/DemeoMods/releases/tag/v1.3.0-skipintro)
-* [RoomFinder](https://github.com/orendain/DemeoMods/releases/tag/v1.4.0-roomfinder)
-* [RoomCode](https://github.com/orendain/DemeoMods/releases/tag/v1.0.0-roomcode)
+* [HouseRules](https://github.com/orendain/DemeoMods/releases/tag/v1.5.0-houserules)
+* [SkipIntro](https://github.com/orendain/DemeoMods/releases/tag/v1.4.0-skipintro)
+* [RoomFinder](https://github.com/orendain/DemeoMods/releases/tag/v1.7.0-roomfinder)
+* [RoomCode](https://github.com/orendain/DemeoMods/releases/tag/v1.2.0-roomcode)
 
 [View all current releases](https://github.com/orendain/DemeoMods/releases)
 
 ## Installation
 
-All mods need to be located within the `\mods\` folder created by the [MelonLoader installation](https://wiki.demeomods.xyz/) within your Demeo install directory.
+All mods need to be located within the `\mods\` folder created by the [MelonLoader installation](https://github.com/LavaGang/MelonLoader#how-to-use-the-installer) within your Demeo install directory.
 
 Please follow any additional configuration required indicated by each mod's Readme file. 
 
