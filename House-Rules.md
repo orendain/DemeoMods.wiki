@@ -75,7 +75,7 @@ We hope to add mod loading within local devices (i.e. Quest headset) possibly in
 >
 > While the file `Newtonsoft.JSON.dll` goes into the `\UserLibs` folder.
 >
-> 🚨 If you do not see a `\Mods` or `\UserLibs` folder(s) you will need to make sure [MelonLoader](https://wiki.demeomods.xyz/) is installed properly.
+> 🚨 If you do not see a `\Mods` or `\UserLibs` folder(s) you will need to make sure [MelonLoader](https://github.com/orendain/DemeoMods/wiki#installation) is installed properly.
 </details>
 
 4. Start Demeo. If the mod loaded correctly you will see the HouseRules UI panel on the right side of the main menu in the VR environment.
