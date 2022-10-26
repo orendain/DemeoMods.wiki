@@ -25,18 +25,19 @@ We hope to add mod loading within local devices (i.e. Quest headset) possibly in
 >
 > __Only the player hosting the game has to have the mod installed, all other players can simply join to participate in a modified game regardless of client or device.__
 
-1. Install [MelonLoader](https://github.com/LavaGang/MelonLoader/releases/download/v0.5.3/MelonLoader.Installer.exe)
-   (must be version `0.5.3` or later).
+1. Install [MelonLoader](https://github.com/LavaGang/MelonLoader#how-to-use-the-installer)
 
 <details>
-  <summary>Detailed MelonLoader Insturctions ℹ️ </summary>
+  <summary>Detailed MelonLoader Instructions ℹ️ </summary>
 
 >Please see detailed instructions for [MelonLoader installation](https://github.com/orendain/DemeoMods/wiki#installation) that is required for all Demeo Mods.
 </details>
 
-2. Download the [HouseRules v1.4.0](https://github.com/orendain/DemeoMods/releases/download/v1.4.0-houserules/HouseRules_1.4.0.zip) ZIP file or visit the [releases page](https://github.com/orendain/DemeoMods/releases) for the current version.
+2. Download the latest [Nightly MelonLoader Alpha](https://nightly.link/LavaGang/MelonLoader/workflows/build/alpha-development) and unzip into the root of your Demeo game directory and allow overwrite. (must be 0.5.7 or later)
 
-3. Unzip the HouseRules ZIP file to your Demeo game install directory, otherwise refer to the manual installation notes below.
+3. Download the [HouseRules v1.5.0](https://github.com/orendain/DemeoMods/releases/download/v1.5.0-houserules/HouseRules_1.5.0.zip) ZIP file or visit the [releases page](https://github.com/orendain/DemeoMods/releases) for the current release version or get the [very latest build](https://github.com/orendain/DemeoMods/actions/workflows/build.yml) here.
+
+4. Unzip the HouseRules ZIP file to your Demeo game install directory, otherwise refer to the manual installation notes below.
 
 <details>
   <summary>View common game install directory locations ℹ️ </summary>
