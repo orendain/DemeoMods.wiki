@@ -6,7 +6,7 @@ Demeo Mods is a collection of mods for the game [Demeo](https://www.resolutionga
 
 ## Using Demeo Mods
 
-In order to use any of the released Demeo Mods you will need to download and install the MelonLoader application. This works with both the Oculus and Steam PC versions of Demeo. You can find [MelonLoader installation](https://github.com/LavaGang/MelonLoader#how-to-use-the-installer) instructions, the latest [MelonLoader update](https://nightly.link/LavaGang/MelonLoader/workflows/build/alpha-development) as well as details for modding Demeo yourself here [Demeo README](https://github.com/orendain/DemeoMods/blob/main/HouseRules_Essentials/README.md).
+In order to use any of the released Demeo Mods you will need to download and install the MelonLoader application. This works with both the Oculus and Steam PC versions of Demeo. You can find [MelonLoader installation](https://github.com/LavaGang/MelonLoader#how-to-use-the-installer) instructions, the latest [MelonLoader update](https://nightly.link/LavaGang/MelonLoader/workflows/build/alpha-development) as well as details for modding Demeo yourself here using [Rules and RuleSets](https://github.com/orendain/DemeoMods/wiki/Creating-Custom-Rulesets-for-HouseRules).
 
 Currently there is not a native headset method for loading mods into Demeo.
 
