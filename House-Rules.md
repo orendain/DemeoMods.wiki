@@ -117,7 +117,7 @@ The mod comes equipped with play-tested rules and rulesets for players to use in
 <details>
   <summary>Developer Details ℹ️ </summary>
 
->See the [HouseRules_Essentials readme](https://github.com/orendain/DemeoMods/HouseRules_Essentials/README.md) for a list of all predefined rules and rulesets.
+>See the [HouseRules_Essentials readme](https://github.com/orendain/DemeoMods/blob/main/README.md) for a list of all predefined rules and rulesets.
 </details>
 
 ### Rules 
