@@ -95,7 +95,7 @@ We hope to add mod loading within local devices (i.e. Quest headset) possibly in
 >\UserLibs
 >```
 >
-> 🚨 If any of these directories are missing then MelonLoader will not work properly. Please close Demeo and re-install via the [MelonLoader Installer](https://github.com/LavaGang/MelonLoader/releases/download/v0.5.3/MelonLoader.Installer.exe).
+> 🚨 If any of these directories are missing then MelonLoader will not work properly. Please close Demeo and re-install via the [MelonLoader Installer](https://github.com/LavaGang/MelonLoader#how-to-use-the-installer).
 </details>
 
 <details>
@@ -108,7 +108,7 @@ We hope to add mod loading within local devices (i.e. Quest headset) possibly in
 >loadRulesetsFromConfig = true
 >```
 >
-> 🚨 If the file does not exist or the text is not in the file then the HouseRule mod has not been properly configured. You may also need to verify the files have been located in the proper folders for the mod. Please see the details under Step 4 titled 'Manual install of the DLL files instructions 📄' for the file and folder locations.
+> 🚨 If the file does not exist or the text is not in the file then the HouseRules mod has not been properly configured. You may also need to verify the files have been located in the proper folders for the mod. Please see the details under Step 4 titled 'Manual install of the DLL files instructions 📄' for the file and folder locations.
 </details>
 
 ## Rules and Rulesets
