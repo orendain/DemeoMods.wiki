@@ -221,7 +221,7 @@ _"A large hand size but you may not get them fast enough."_
 - 🚧 Skirmish-only 🚧
 - Card recycle value increased 50%
 - Card mana generation value decreased 10%
-- Hand size increased to 22 cards
+- Hand size increased to 20 cards
 
 
 ## Creating Custom Rulesets
