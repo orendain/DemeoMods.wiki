@@ -213,7 +213,7 @@ _"A mode with a small hand but fast turnaround time on cards means you need to n
 - 🚧 Skirmish-only 🚧
 - Card recycle value increased 50%
 - Card mana generation increased 50%
-- Hand size reduced to 7 cards
+- Hand size reduced to 7 cards plus replenishables
 
 
 #### Hoarders
@@ -221,7 +221,7 @@ _"A large hand size but you may not get them fast enough."_
 - 🚧 Skirmish-only 🚧
 - Card recycle value increased 50%
 - Card mana generation value decreased 10%
-- Hand size increased to 20 cards
+- Hand size increased to 20 cards plus replenishables
 
 
 ## Creating Custom Rulesets
