@@ -122,28 +122,46 @@ The mod comes equipped with play-tested rules and rulesets for players to use in
 As rules are created we will update the list below. These are all the play tested rules contained within the mod present for the players use. If you would like to learn about the JSON configuration and in-depth details of each rule [visit the ReadMe file for HouseRules Essentials](https://github.com/orendain/DemeoMods/blob/main/HouseRules_Essentials/README.md) to do so.
 
 Rules below work in both Private Multiplayer and Skirmish game modes:
-- __AbilityActionCostAdjustedRule__: Adjusts the casting costs for player abilitites.
-- __AbilityAoeAdjustedRule__: Adjusts the Area of Effect range(s) for abilities.
+- __AbilityActionCostAdjustedRule__: Adjusts the casting costs for player abilitites
+- __AbilityAoeAdjustedRule__: Adjusts the Area of Effect range(s) for abilities
+- __AbilityBackstabAdjustedRule__: Adjusts abilities to allow them to gain backstab
 - __AbilityDamageAdjustedRule__: Ability damage is adjusted
-- __CardAdditionOverriddenRule__: Overrides the lists of cards which players receive from chests & karma
+- __AbilityHealOverriddenRule__: Overrides the amount of healing of an Ability
+- __AbilityStealthDamageOverriddenRule__: Overrides the amount of stealth damage for abilities
+- __BackstabConfigOverriddenRule__: Overrides which ♟️BoardPiece's can backstab
+- __CardAdditionOverriddenRule__: Overrides the lists of cards which players receive from chests & mana
+- __CardClassRestrictionOverriddenRule__: Overrides Character Class assignments for cards
 - __CardEnergyFromAttackMultipliedRule__: Card energy from attack is multiplied
 - __CardEnergyFromRecyclingMultipliedRule__: Card energy from recycling is multiplied
 - __CardSellValueMultipliedRule__: Card sell values are multiplied
+- __CourageShantyAddsHPRule__: In addition to normal effects, Courage Shanty also adds health
 - __EnemyAttackScaledRule__: Enemy ⚔️attack⚔️ damage is scaled
+- __EnemyCooldownOverriddenRule:__ Overrides enemy cooldown turns for specified abilities
 - __EnemyDoorOpeningDisabledRule__: Enemy 🚪door🚪 opening ability disabled
 - __EnemyHealthScaledRule__: Enemy health is scaled
 - __EnemyRespawnDisabledRule__: Enemy respawns are disabled
+- __FreeAbilityOnCritRule:__ A Critical Hit rewards you with a free ability
 - __GoldPickedUpMultipliedRule__: 💰Gold💰 picked up is multiplied
+- __LampTypesOverriddenRule__: Overrides which lamps are allowed to spawn and on which floors
 - __LevelExitLockedUntilAllEnemiesDefeatedRule__: The 🔒exit🔑 from each level will not open if any enemies remain.
+- __LevelPropertiesModifiedRule__: Modifies the level properties (EX: number of chests, fountains, and amount of gold) that can spawn on each level
+- __LevelSequenceOverriddenRule__: Overrides the map level sequence with custom settings
+- __MonsterDeckOverriddenRule__: Overrides which enemies can spawn in groups
+- __PartyElectricityDamageOverriddenRule__: Overrides electrical damage so it can't harm party members
 - __PetsFocusHunterMarkRule__: Pets focus on hunter marked enemies
-- __PieceBehavioursListOverriddenRule__: The list of behaviours that a ♟️BoardPiece behaves is overridden.
+- __PieceAbilityListOverriddenRule__: The list of abilities that a ♟️BoardPiece can use is overridden.
+- __PieceBehavioursListOverriddenRule__: The list of behaviours that a ♟️BoardPiece behaves is overridden
 - __PieceConfigAdjustedRule__: Allows customization of any numeric field for any ♟️BoardPiece
 - __PieceImmunityListAdjustedRule__: Allows the list of immunities for any ♟️BoardPiece to be overridden
-- __PiecePieceTypeListOverridden__: Allows the list of PieceTypes for a ♟️BoardPiece to be overridden.
-- __RoundCountLimitedRule__:  Sets a limit for the maximum number of rounds a game may take.
+- __PiecePieceTypeListOverridden__: Allows the list of PieceTypes for a ♟️BoardPiece to be overridden
+- __RegainAbilityIfMaxxedOutOverriddenRule__: Overrides using a potion if a player is already at the max for that stat
+- __RoundCountLimitedRule__:  Sets a limit for the maximum number of rounds a game may take
+- __SpawnCategoryOverriddenRule__: Overrides the list of enemies that are allowed to spawn
 - __StartCardsModifiedRule__: Player 🎴 starting cards 🎴 are modified
-- __StatModifiersOverriden__: The additiveBonus parameters of StatModifiers are overridden.
+- __StatModifiersOverriden__: The additiveBonus parameters of StatModifiers are overridden
 - __StatusEffectConfigRule__: The parameters of different StatusEffects (🔥Torch, 🤢Poison, 🥶Frozen) can be overridden
+- __TileEffectDurationOverriddenRule__: Overrides the amount of time an effect can remain on the ground (EX: gas, acid, web, water)
+- __TurnOrderOverriddenRule__: Overrides the original turn order by character class order
 
 🚧 The following rules are _Skirmish-only and DO NOT work properly in multiplayer games._ 🚧
 - __CardLimitModifiedRule__: Card limit is modified
