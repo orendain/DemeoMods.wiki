@@ -30,7 +30,7 @@ We hope to add mod loading within local devices (i.e. Quest headset) possibly in
 <details>
   <summary>Detailed MelonLoader Instructions ℹ️ </summary>
 
->Please see detailed instructions for [MelonLoader installation](https://github.com/orendain/DemeoMods/wiki#installation) that is required for all Demeo Mods. You must install v0.5.7!
+>Please see detailed instructions for [MelonLoader installation](https://github.com/orendain/DemeoMods/wiki#installation) that is required for all Demeo Mods. You must un-check the 'Latest' box, then select v0.5.7 from the drop-down list!
 </details>
 
 2. Visit the [releases page](https://github.com/orendain/DemeoMods/releases) for the current release version or get the [very latest build](https://github.com/orendain/DemeoMods/actions/workflows/build.yml) here.
