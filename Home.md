@@ -22,7 +22,7 @@ The current collection of released mods include:
 
 ## Installation
 
-All mods need to be located within the `\mods\` folder created by the [MelonLoader installation](https://github.com/LavaGang/MelonLoader#how-to-use-the-installer) within your Demeo install directory.
+All mods need to be located within the `\mods\` folder that should have been created by the MelonLoader installation within your Demeo install directory.
 
 Please follow any additional configuration required indicated by each mod's Readme file. 
 
