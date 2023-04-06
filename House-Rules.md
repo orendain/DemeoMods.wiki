@@ -25,7 +25,7 @@ We hope to add mod loading within local devices (i.e. Quest headset) possibly in
 >
 > __Only the player hosting the game has to have the mod installed, all other players can simply join to participate in a modified game regardless of client or device.__
 
-1. Install [MelonLoader](https://github.com/LavaGang/MelonLoader#how-to-use-the-installer). Please see detailed instructions for [MelonLoader installation](https://github.com/orendain/DemeoMods/wiki#installation) that is required for all Demeo Mods.
+1. Install [MelonLoader](https://github.com/LavaGang/MelonLoader#how-to-use-the-installer). Please see detailed instructions for [MelonLoader installation](https://github.com/orendain/DemeoMods/wiki#installation) that is required for all Demeo Mods.    
 🚨 **You must un-check the 'Latest' box then select v0.5.7 from the drop-down list** 🚨
 
 2. Visit the [releases page](https://github.com/orendain/DemeoMods/releases) for the current release version of HouseRules or get the [very latest build](https://github.com/orendain/DemeoMods/actions/workflows/build.yml) here.
