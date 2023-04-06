@@ -6,17 +6,18 @@ Demeo Mods is a collection of mods for the game [Demeo](https://www.resolutionga
 
 ## Using Demeo Mods
 
-In order to use any of the released Demeo Mods you will need to download and install the MelonLoader application. This works with both the Oculus and Steam PC versions of Demeo. You can find [MelonLoader installation](https://github.com/LavaGang/MelonLoader#how-to-use-the-installer) instructions, the latest [MelonLoader update](https://nightly.link/LavaGang/MelonLoader/workflows/build/alpha-development) as well as details for modding Demeo yourself here using [Rules and RuleSets](https://github.com/orendain/DemeoMods/wiki/Creating-Custom-Rulesets-for-HouseRules).
+In order to use any of the released Demeo Mods you will need to download and install the MelonLoader application. This works with both the Oculus and Steam PC versions of Demeo. You can find the latest [MelonLoader update](https://nightly.link/LavaGang/MelonLoader/workflows/build/alpha-development) as well as details for modding Demeo yourself here using [Rules and RuleSets](https://github.com/orendain/DemeoMods/wiki/Creating-Custom-Rulesets-for-HouseRules).
 
 Currently there is not a native headset method for loading mods into Demeo.
 
 ### Released Mods
 
 The current collection of released mods include:
-* [HouseRules](https://github.com/orendain/DemeoMods/releases/tag/v1.5.0-houserules)
+* [HouseRules](https://github.com/orendain/DemeoMods/releases/tag/unofficial-v1.6.1-houserules)
 * [SkipIntro](https://github.com/orendain/DemeoMods/releases/tag/v1.4.0-skipintro)
 * [RoomFinder](https://github.com/orendain/DemeoMods/releases/tag/v1.7.0-roomfinder)
 * [RoomCode](https://github.com/orendain/DemeoMods/releases/tag/v1.2.0-roomcode)
+* [AdvancedStats](https://github.com/orendain/DemeoMods/releases/tag/v1.0.0-advancedstats)
 
 [View all current releases](https://github.com/orendain/DemeoMods/releases)
 
