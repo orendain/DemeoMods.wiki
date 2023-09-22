@@ -8,7 +8,7 @@ So what does HouseRules do? Well it applies customizations to many settings, val
 <details>
   <summary>Developer Details ℹ️ </summary>
 
->See the [HouseRules_Core readme](https://github.com/orendain/DemeoMods/blob/main/README.md) for information about the HouseRules framework.
+>See the [HouseRules.Core readme](https://github.com/orendain/DemeoMods/blob/main/README.md) for information about the HouseRules framework.
 </details>
 
 ### How it works
@@ -114,7 +114,7 @@ The mod comes equipped with play-tested rules and rulesets for players to use in
 </details>
 
 ### Rules 
-As rules are created we will update the list below. These are all the play tested rules contained within the mod present for the players use. If you would like to learn about the JSON configuration and in-depth details of each rule [visit the ReadMe file for HouseRules Essentials](https://github.com/orendain/DemeoMods/blob/main/HouseRules_Essentials/README.md) to do so.
+As rules are created we will update the list below. These are all the play tested rules contained within the mod present for the players use. If you would like to learn about the JSON configuration and in-depth details of each rule [visit the ReadMe file for HouseRules Essentials](https://github.com/orendain/DemeoMods/blob/main/HouseRules.Essentials/README.md) to do so.
 
 Rules below work in both Private Multiplayer and Skirmish game modes:
 - __AbilityActionCostAdjustedRule__: Adjusts the casting costs for player abilitites
