@@ -27,8 +27,8 @@ We hope to add mod loading within local devices (i.e. Quest headset) possibly in
 >
 > __Only the player hosting the game has to have the mod installed, all other players can simply join to participate in a modified game regardless of client or device.__
 
-1. Install **version 0.5.7** of [MelonLoader](https://github.com/LavaGang/MelonLoader.Installer/releases/latest/download/MelonLoader.Installer.exe).
-🚨 **You must un-check the 'Latest' box then select v0.5.7 from the drop-down list** 🚨
+1. Install either **version 5.4.22** of [BepInEx](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.22) by unzipping it into your Demeo game directory or install **version 0.5.7** of [MelonLoader](https://github.com/LavaGang/MelonLoader.Installer/releases/latest/download/MelonLoader.Installer.exe) by running the installer, selecting your Demeo directory and then click INSTALL.
+🚨 **For MelonLoader you must un-check the 'Latest' box then select v0.5.7 from the drop-down list** 🚨
 
 2. Visit the [releases page](https://github.com/orendain/DemeoMods/releases) for the current release version of HouseRules or get the [very latest build](https://github.com/orendain/DemeoMods/actions/workflows/build.yml) here.
 
@@ -80,17 +80,30 @@ We hope to add mod loading within local devices (i.e. Quest headset) possibly in
 ### Troubleshooting Installation
 
 <details>
+  <summary>How to verify the BepInEx is installed ℹ️ </summary>
+
+> You will see the BepInEx UI panel to the left of the main menu in the VR environment. You can also check manually for the following directory and file listed within your Demeo game install directory:
+>```
+>\BepInEx
+>winhttp.dll
+>```
+>
+> 🚨 If any of these directories are missing then BepInEx will not work properly. Please close Demeo and re-install [BepInEx](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.22).
+</details>
+
+<details>
   <summary>How to verify the MelonLoader is installed ℹ️ </summary>
 
-> You will see the MelonLoader UI panel to the left of the main menu in the VR environment. You can also check manually for the following directories listed within your Demeo game install directory:
+> You will see the MelonLoader UI panel to the left of the main menu in the VR environment. You can also check manually for the following directory and file listed within your Demeo game install directory:
 >```
 >\MelonLoader
 >\Mods
 >\UserData
 >\UserLibs
+>version.dll
 >```
 >
-> 🚨 If any of these directories are missing then MelonLoader will not work properly. Please close Demeo and re-install via the [MelonLoader Installer](https://github.com/LavaGang/MelonLoader#how-to-use-the-installer).
+> 🚨 If any of these directories are missing then MelonLoader will not work properly. Please close Demeo and re-install [MelonLoader](https://github.com/LavaGang/MelonLoader.Installer/releases/latest/download/MelonLoader.Installer.exe).
 </details>
 
 <details>
