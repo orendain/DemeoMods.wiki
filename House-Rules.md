@@ -21,7 +21,9 @@ We hope to add mod loading within local devices (i.e. Quest headset) possibly in
 ## Installation
 
 > **Note: Only PC VR client versions, Oculus or Steam, of Demeo are currently supported.**\
-> E.g. You can host this mod with a Quest2 only when it's linked to a PC.
+> E.g. You can host this mod with a Quest2 or Quest3 only when it's linked to a PC.
+>
+> If you're using **`Virtual Desktop`** make sure to **right-click** the Virtual Desktop Streamer, go to **Settings** and set OpenXR Runtime to **VDXR** (only need to do this once) or your game may not load or it will load in SteamVR and slow it down (plus throw a TON of errors in the console screen).
 >
 > __Only the player hosting the game has to have the mod installed, all other players can simply join to participate in a modified game regardless of client or device.__
 
