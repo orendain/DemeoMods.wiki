@@ -82,7 +82,7 @@ We hope to add mod loading within local devices (i.e. Quest headset) possibly in
 <details>
   <summary>How to verify the BepInEx is installed ℹ️ </summary>
 
-> You will see the BepInEx UI panel to the left of the main menu in the VR environment. You can also check manually for the following directory and file listed within your Demeo game install directory:
+> Check manually for the following directory and file listed within your Demeo game install directory:
 >```
 >\BepInEx
 >winhttp.dll
